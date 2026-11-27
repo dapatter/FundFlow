@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/crm/"
+title = "Spartan Capital CRM"
+description = "Central CRM dashboard for Spartan Capital's multi-deal platform. Shows all investor leads and contacts aggregated from every deal (VTNAM Sports, Ethereal.AI, and future clients), with filters by deal and source, Brevo campaign builder, Surfe/Folk sync controls, and automated campaign triggers per deal."
+version = "1.0.0"
+id = "artifacts/crm"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/crm/" ]
+localPort = 22444
+
+[services.development]
+run = "pnpm --filter @workspace/crm run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/crm", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/crm/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22444"
+BASE_PATH = "/crm/"

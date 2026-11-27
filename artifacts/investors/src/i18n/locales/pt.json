@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "Plataforma",
+    "services": "Serviços",
+    "transactions": "Transações",
+    "approach": "Abordagem",
+    "contact": "Contacto",
+    "investorPortal": "Portal do Investidor"
+  },
+  "hero": {
+    "titleLine1": "Capital privado,",
+    "titleLine2": "colocado com precisão.",
+    "subtitle": "Consultoria financeira para investidores wholesale. Serviços de MIS e fiduciários para fundos não cotados e promotores imobiliários."
+  },
+  "platform": {
+    "item1Title": "Mandatos exclusivos para wholesale",
+    "item1Body": "Selecionados exclusivamente para investidores sofisticados e institucionais, assegurando o alinhamento entre capital e propósito.",
+    "item2Title": "Due diligence de nível institucional",
+    "item2Body": "Estruturas de avaliação rigorosas aplicadas a cada oportunidade, com foco em vantagens competitivas duradouras.",
+    "item3Title": "Acesso direto",
+    "item3Body": "Relações diretas com fundadores, equipas de gestão e condições preferenciais nas operações."
+  },
+  "tombstone": {
+    "recordNotice": "Este anúncio é publicado apenas para efeitos de registo",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "Ver a oferta",
+    "registerInterest": "Registar interesse",
+    "promoter": {
+      "exclusiveAdvisor": "foi nomeada consultora corporativa exclusiva de",
+      "financialAdvisor": "atuou como consultora financeira exclusiva de"
+    },
+    "status": {
+      "OPEN": "ABERTO",
+      "COMPLETED": "CONCLUÍDO"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "Plataforma soberana de IA como serviço, Canberra Data Centres. MOU âncora de A$112M com a Chair Capital.",
+      "amount": "Ronda bridge de A$12.000.000: Capital, ações ordinárias",
+      "returns": "TIR de 29,9% no cenário base · ~40%+ no cenário otimista · horizonte de saída de 5–7 anos"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "Expansão de padel, Vietname",
+      "amount": "Captação alvo de A$2.500.000: Investimento mínimo A$50.000",
+      "returns": "TIR alvo de 20,41% · CAGR de mercado de 26%"
+    },
+    "completed": {
+      "companyName": "Detalhes disponíveis mediante pedido",
+      "description": "Aquisição estratégica em ativos reais",
+      "amount": "Não divulgado"
+    }
+  },
+  "services": {
+    "sectionTitle": "Serviços de MIS e Fiduciários",
+    "sectionSubtitle": "Para gestores de fundos e promotores imobiliários",
+    "cta": "Discuta a sua estrutura",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "Autorizados em valores mobiliários, dívida, managed investment schemes e derivados. Prestamos serviços de estruturação e intermediação para quem pretende operar diferentes tipos de managed investment schemes.",
+    "item2Title": "Serviços fiduciários",
+    "item2Body": "Serviços fiduciários e de intermediação para promotores imobiliários, fundos não cotados e fundos imobiliários, disponibilizando a infraestrutura licenciada de que o seu veículo necessita.",
+    "item3Title": "Licenciamento AFSL e design de produtos",
+    "item3Body": "Licenciamento AFSL e design de produtos para gestores de fundos, startups fintech, promotores imobiliários e fundos imobiliários, da primeira estrutura até à distribuição.",
+    "item4Title": "Consultoria corporativa e distribuição",
+    "item4Body": "Trabalhamos em conjunto com grupos de corretagem, consultores, especialistas e profissionais de RP e RI para facilitar transações e investimentos de investidores wholesale."
+  },
+  "transactions": {
+    "sectionTitle": "Transações selecionadas",
+    "sectionSubtitle": "Um historial de execução precisa",
+    "wholesaleBadge": "Apenas investidores wholesale",
+    "footnote": "Historial adicional de transações está disponível para investidores qualificados mediante pedido."
+  },
+  "about": {
+    "headlineLine1": "Precisão boutique.",
+    "headlineLine2": "Escala institucional.",
+    "bodyBeforeHighlight": "Fundada em 2018, a Spartan Capital Management é consultora corporativa de empresas, fundadores e investidores, oferecendo serviços de consultoria corporativa e banca de investimento numa vasta gama de setores. Estamos autorizados em ",
+    "bodyHighlight": "valores mobiliários, dívida, managed investment schemes e derivados",
+    "bodyAfterHighlight": ", oferecendo um conjunto de serviços totalmente integrado no setor imobiliário, mineração, mercados de capitais de ações e dívida e operações de negociação de derivados, exclusivamente no mercado wholesale.",
+    "leadershipLabel": "Liderança",
+    "leaderName": "Darren Patterson",
+    "leaderRole": "Diretor Executivo",
+    "leaderQuote": "«A maioria das operações não fracassa por causa do financiamento. Fracassa porque o alinhamento desaparece muito antes da documentação.»",
+    "leaderBio1": "O Sr. Patterson traz mais de 20 anos de experiência com empresas tecnológicas start-up e blue-chip na Austrália, Europa, EUA e Ásia, abrangendo telecomunicações, TI, media digital, fintech, proptech, private equity, capital de risco e mercados de capitais públicos. Colabora com empresas, investidores e equipas de gestão como diretor, consultor, líder empresarial sénior ou investidor para facilitar resultados excecionais em toda a região APAC.",
+    "leaderBio2": "É cofundador e antigo CEO da BrickX, a primeira plataforma regulada de investimento imobiliário da Austrália, integrou vários conselhos de administração de empresas cotadas e é Financial Licence Holder e Responsible Manager, bem como graduate member do Australian Institute of Company Directors. Possui um MBA pela University of Chicago Booth School of Business e uma licenciatura em Ciência da Computação pela University of Technology Sydney.",
+    "linkedin": "Ligar-se no LinkedIn",
+    "marketEntryLabel": "Market Entry Experience",
+    "marketEntryAustralia": "Australia",
+    "marketEntryEurope": "Europe",
+    "marketEntryUS": "United States",
+    "marketEntryAsia": "Asia-Pacific",
+    "marketEntryNote": "Two decades guiding companies into new markets as director, investor and operator."
+  },
+  "form": {
+    "title": "Registar interesse",
+    "subtitle": "Exclusivamente para investidores wholesale",
+    "fullName": "Nome completo *",
+    "email": "Endereço de email *",
+    "phone": "Número de telefone",
+    "company": "Empresa / Fundo",
+    "interestedOpportunity": "Oportunidade de interesse",
+    "generalEnquiry": "Questão geral",
+    "message": "Mensagem",
+    "submit": "Enviar pedido",
+    "genericError": "Ocorreu um erro.",
+    "submitError": "Não foi possível enviar o pedido",
+    "successTitle": "Pedido recebido",
+    "successMessage": "Obrigado pelo seu interesse. Um membro da nossa equipa entrará em contacto em breve para o auxiliar com o seu pedido.",
+    "submitAnother": "Enviar outro",
+    "invalidEmail": "Por favor, introduza um endereço de e-mail válido."
+  },
+  "footer": {
+    "sydneyOffice": "Escritório de Sydney",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Austrália",
+    "contact": "Contacto",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "Aviso importante:",
+    "disclaimerText": "Esta é uma oportunidade de investimento regulada. As informações aqui contidas são confidenciais e destinam-se exclusivamente a investidores wholesale/sofisticados, conforme definido pela Corporations Act 2001 (Cth).",
+    "generalAdviceLabel": "Aviso sobre aconselhamento geral:",
+    "generalAdviceText": "As informações neste website são de natureza geral e não têm em conta os seus objetivos, situação financeira ou necessidades; o desempenho passado não é um indicador fiável do desempenho futuro; pondere procurar aconselhamento financeiro independente antes de investir.",
+    "noOfferLabel": "Sem oferta:",
+    "noOfferText": "Nada neste site constitui uma oferta de valores mobiliários a investidores de retalho; as ofertas são feitas apenas através de documentos formais de oferta dirigidos a investidores elegíveis.",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. Todos os direitos reservados."
+  },
+  "share": {
+    "button": "Partilhar oportunidades",
+    "shareOn": "Partilhar no {{platform}}"
+  },
+  "stickyCta": {
+    "label": "Apenas investidores wholesale",
+    "title": "Garanta a sua alocação",
+    "body": "Duas transações abertas: alocação prioritária por ordem de compromisso. Disponibilidade limitada.",
+    "button": "Registar interesse",
+    "dismiss": "Fechar"
+  },
+  "marketEntry": {
+    "label": "Consultoria internacional",
+    "title": "Fundadores e entrada em mercados",
+    "body": "Ajudamos empresas de finanças, marketing e TI, fundadores, incorporadores e gestores de fundos na Austrália, Singapura, Hong Kong, Malásia, Vietname, Reino Unido, Estados Unidos, Índia e Indonésia a escalar digitalmente, captar capital e crescer, com mais de 30 anos de experiência internacional.",
+    "countries": [
+      "Austrália",
+      "Singapura",
+      "Hong Kong",
+      "Malásia",
+      "Vietname",
+      "Reino Unido",
+      "Estados Unidos",
+      "Índia",
+      "Indonésia"
+    ],
+    "cta": "Conectar no LinkedIn"
+  },
+  "chat": {
+    "button": "Concierge",
+    "title": "Concierge do Investidor",
+    "greeting": "Bem-vindo à Spartan Capital. O que o traz aqui hoje: investir, captar capital ou conhecer os nossos serviços de licenciamento e fiduciários?",
+    "optionInvest": "Quero investir",
+    "optionRaise": "Quero captar capital",
+    "optionLicensing": "Serviços de licenciamento e fiduciários",
+    "placeholder": "Escreva a sua mensagem…",
+    "error": "Lamentamos, ocorreu um erro. Tente novamente ou utilize o formulário de contacto abaixo.",
+    "disclaimer": "Apenas informação geral, não constitui aconselhamento financeiro."
+  }
+}

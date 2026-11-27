@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "Platform",
+    "services": "Services",
+    "transactions": "Transactions",
+    "approach": "Approach",
+    "contact": "Contact",
+    "investorPortal": "Investor Portal"
+  },
+  "hero": {
+    "titleLine1": "Private capital,",
+    "titleLine2": "precisely placed.",
+    "subtitle": "Financial advisory for wholesale investors. MIS and trustee services for unlisted funds and property developers."
+  },
+  "platform": {
+    "item1Title": "Wholesale Mandates",
+    "item1Body": "Curated exclusively for sophisticated and institutional investors, ensuring alignment of capital and intent.",
+    "item2Title": "Institutional Diligence",
+    "item2Body": "Rigorous assessment frameworks applied to every opportunity, focusing on durable competitive advantages.",
+    "item3Title": "Direct Access",
+    "item3Body": "Unmediated relationships with founders, management teams, and preferential deal terms."
+  },
+  "tombstone": {
+    "recordNotice": "This announcement appears as a matter of record only",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "View offering",
+    "registerInterest": "Register Interest",
+    "promoter": {
+      "exclusiveAdvisor": "has been retained as exclusive corporate advisor for",
+      "financialAdvisor": "acted as exclusive financial advisor to"
+    },
+    "status": {
+      "OPEN": "OPEN",
+      "COMPLETED": "COMPLETED"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "Sovereign AI as a Service platform, Canberra Data Centres. A$112M Chair Capital cornerstone MOU.",
+      "amount": "A$12,000,000 Bridge Round: Equity, Ordinary Shares",
+      "returns": "29.9% base case IRR · ~40%+ bull case · 5 to 7 year exit horizon"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "Padel Tennis Expansion, Vietnam",
+      "amount": "A$2,500,000 Target Raise: Min. Investment A$50,000",
+      "returns": "20.41% target IRR · 26% market CAGR"
+    },
+    "completed": {
+      "companyName": "Details available upon request",
+      "description": "Strategic Acquisition in Real Assets",
+      "amount": "Undisclosed"
+    }
+  },
+  "services": {
+    "sectionTitle": "MIS & Trustee Services",
+    "sectionSubtitle": "For fund managers & property developers",
+    "cta": "Discuss your structure",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "Authorised in securities, debt, managed investment schemes and derivatives. We provide structuring and intermediary services for those wanting to operate different types of managed investment schemes.",
+    "item2Title": "Trustee Services",
+    "item2Body": "Trustee and intermediary services for property developers, unlisted funds and property funds, providing the licensed infrastructure your vehicle requires.",
+    "item3Title": "AFSL Licensing & Product Design",
+    "item3Body": "AFSL licensing and product design for fund managers, fintech startups, real estate developers and property funds, from first structure through to distribution.",
+    "item4Title": "Corporate Advisory & Distribution",
+    "item4Body": "We work alongside stockbroker groups, advisors, consultants, and PR & IR specialists to facilitate transactions and investments from wholesale investors."
+  },
+  "transactions": {
+    "sectionTitle": "Selected Transactions",
+    "sectionSubtitle": "A record of precise execution",
+    "wholesaleBadge": "Wholesale Investors Only",
+    "footnote": "Further transaction history is available to qualified investors upon request."
+  },
+  "about": {
+    "headlineLine1": "Boutique precision.",
+    "headlineLine2": "Institutional scale.",
+    "bodyBeforeHighlight": "Founded in 2018, Spartan Capital Management is a corporate advisor to companies, founders and investors, offering corporate advisory and investment banking services across a range of sectors. We are authorised in ",
+    "bodyHighlight": "securities, debt, managed investment schemes and derivatives",
+    "bodyAfterHighlight": ", offering a fully integrated set of services across real estate, mining, equity and debt capital markets, and derivative trading operations, exclusively within the wholesale market.",
+    "leadershipLabel": "Leadership",
+    "leaderName": "Darren Patterson",
+    "leaderRole": "Managing Director",
+    "leaderQuote": "“Most deals don't fall over because of funding. They fall over because alignment disappears long before the paperwork does.”",
+    "leaderBio1": "Darren Patterson brings more than 20 years' experience with startups and established technology companies across Australia, Europe, the US and Asia, spanning telecoms, IT, digital media, fintech, property tech, private equity, venture capital and public capital markets. He engages with companies, investors and management teams as a director, consultant, senior business leader or investor to facilitate exceptional outcomes across APAC.",
+    "leaderBio2": "He is cofounder and former CEO of BrickX, Australia's first regulated property investment platform, has served on several public boards, and is a Financial Licence Holder and Responsible Manager and a graduate member of the Australian Institute of Company Directors. He holds an MBA from the University of Chicago Booth School of Business and a Bachelor of Computer Science from the University of Technology Sydney.",
+    "linkedin": "Connect on LinkedIn",
+    "marketEntryLabel": "Market Entry Experience",
+    "marketEntryAustralia": "Australia",
+    "marketEntryEurope": "Europe",
+    "marketEntryUS": "United States",
+    "marketEntryAsia": "Asia Pacific",
+    "marketEntryNote": "Two decades guiding companies into new markets as director, investor and operator."
+  },
+  "form": {
+    "title": "Register Interest",
+    "subtitle": "Strictly for wholesale investors",
+    "fullName": "Full Name *",
+    "email": "Email Address *",
+    "phone": "Phone Number",
+    "company": "Company / Fund",
+    "interestedOpportunity": "Interested Opportunity",
+    "generalEnquiry": "General Enquiry",
+    "message": "Message",
+    "submit": "Submit Enquiry",
+    "genericError": "An error occurred.",
+    "submitError": "Failed to submit enquiry",
+    "successTitle": "Enquiry Received",
+    "successMessage": "Thank you for your interest. A member of our team will be in touch shortly to assist with your request.",
+    "submitAnother": "Submit another",
+    "invalidEmail": "Please enter a valid email address."
+  },
+  "footer": {
+    "sydneyOffice": "Sydney Office",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Australia",
+    "contact": "Contact",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "Important Disclaimer:",
+    "disclaimerText": "This is a regulated investment opportunity. The information contained herein is confidential and intended for wholesale/sophisticated investors only as defined by the Corporations Act 2001 (Cth).",
+    "generalAdviceLabel": "General Advice Warning:",
+    "generalAdviceText": "Information on this website is general in nature and does not take into account your objectives, financial situation or needs; past performance is not a reliable indicator of future performance; consider seeking independent financial advice before investing.",
+    "noOfferLabel": "No Offer:",
+    "noOfferText": "Nothing on this site constitutes an offer of securities to retail investors; offers are made only via formal offer documents to eligible investors.",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. All rights reserved."
+  },
+  "share": {
+    "button": "Share Opportunities",
+    "shareOn": "Share on {{platform}}"
+  },
+  "stickyCta": {
+    "label": "Wholesale investors only",
+    "title": "Secure your allocation",
+    "body": "Two open transactions: priority allocation in order of commitment. Limited availability.",
+    "button": "Register Interest",
+    "dismiss": "Dismiss"
+  },
+  "marketEntry": {
+    "label": "Cross Border Advisory",
+    "title": "Founders & Market Entry",
+    "body": "We help finance, marketing and IT firms, founders, developers and fund managers across Australia, Singapore, Hong Kong, Malaysia, Vietnam, the United Kingdom, the United States, India and Indonesia scale digitally, raise capital and grow, backed by more than 30 years of international experience.",
+    "countries": [
+      "Australia",
+      "Singapore",
+      "Hong Kong",
+      "Malaysia",
+      "Vietnam",
+      "United Kingdom",
+      "United States",
+      "India",
+      "Indonesia"
+    ],
+    "cta": "Connect on LinkedIn"
+  },
+  "chat": {
+    "button": "Concierge",
+    "title": "Investor Concierge",
+    "greeting": "Welcome to Spartan Capital. What brings you here today: are you looking to invest, raise capital, or explore our licensing and trustee services?",
+    "optionInvest": "I want to invest",
+    "optionRaise": "I want to raise capital",
+    "optionLicensing": "Licensing & trustee services",
+    "placeholder": "Type your message…",
+    "error": "Sorry, something went wrong. Please try again or use the enquiry form below.",
+    "disclaimer": "General information only, not financial advice."
+  }
+}

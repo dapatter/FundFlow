@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "平台",
+    "services": "服务",
+    "transactions": "交易记录",
+    "approach": "理念",
+    "contact": "联系我们",
+    "investorPortal": "投资者门户"
+  },
+  "hero": {
+    "titleLine1": "私募资本，",
+    "titleLine2": "精准配置。",
+    "subtitle": "面向批发投资者的金融顾问服务。为非上市基金和房地产开发商提供 MIS 与受托人服务。"
+  },
+  "platform": {
+    "item1Title": "仅限批发投资者的委托",
+    "item1Body": "专为成熟投资者和机构投资者甄选，确保资本与意图的一致。",
+    "item2Title": "机构级尽职调查",
+    "item2Body": "对每一个机会均采用严谨的评估框架，聚焦于持久的竞争优势。",
+    "item3Title": "直接对接",
+    "item3Body": "与创始人、管理团队建立直接关系，并享有优惠的交易条款。"
+  },
+  "tombstone": {
+    "recordNotice": "本公告仅供存档记录之用",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "查看项目",
+    "registerInterest": "登记意向",
+    "promoter": {
+      "exclusiveAdvisor": "已受聘担任以下企业的独家企业顾问：",
+      "financialAdvisor": "担任以下企业的独家财务顾问："
+    },
+    "status": {
+      "OPEN": "进行中",
+      "COMPLETED": "已完成"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "主权级 AI 即服务平台，Canberra Data Centres。与 Chair Capital 达成 A$112M 基石谅解备忘录。",
+      "amount": "A$12,000,000 过桥轮: 股权，普通股",
+      "returns": "基准情形 IRR 29.9% · 乐观情形约 40%+ · 退出周期 5–7 年"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "板式网球业务扩张，越南",
+      "amount": "目标募集 A$2,500,000: 最低投资额 A$50,000",
+      "returns": "目标 IRR 20.41% · 市场 CAGR 26%"
+    },
+    "completed": {
+      "companyName": "详情可应要求提供",
+      "description": "实物资产领域的战略性收购",
+      "amount": "未披露"
+    }
+  },
+  "services": {
+    "sectionTitle": "MIS 与受托人服务",
+    "sectionSubtitle": "面向基金管理人与房地产开发商",
+    "cta": "探讨您的架构",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "已获准从事证券、债务、managed investment schemes 及衍生品业务。我们为希望运营各类 managed investment schemes 的机构提供架构设计与中介服务。",
+    "item2Title": "受托人服务",
+    "item2Body": "为房地产开发商、非上市基金和房地产基金提供受托人及中介服务，为您的投资载体提供所需的持牌基础设施。",
+    "item3Title": "AFSL 牌照与产品设计",
+    "item3Body": "为基金管理人、金融科技初创企业、房地产开发商和房地产基金提供 AFSL 牌照与产品设计，涵盖从初始架构到分销的全流程。",
+    "item4Title": "企业顾问与分销",
+    "item4Body": "我们与证券经纪机构、顾问、咨询专家以及公关与投资者关系专业人士协作，促成来自批发投资者的交易与投资。"
+  },
+  "transactions": {
+    "sectionTitle": "精选交易",
+    "sectionSubtitle": "精准执行的记录",
+    "wholesaleBadge": "仅限批发投资者",
+    "footnote": "更多交易记录可应合格投资者的要求提供。"
+  },
+  "about": {
+    "headlineLine1": "精品级的精准。",
+    "headlineLine2": "机构级的规模。",
+    "bodyBeforeHighlight": "Spartan Capital Management 成立于 2018 年，是面向企业、创始人和投资者的企业顾问，为多个行业提供企业顾问与投资银行服务。我们已获准从事",
+    "bodyHighlight": "证券、债务、managed investment schemes 及衍生品",
+    "bodyAfterHighlight": "业务，提供覆盖房地产、矿业、股权与债务资本市场以及衍生品交易业务的全面整合服务，仅限于批发市场。",
+    "leadershipLabel": "领导团队",
+    "leaderName": "Darren Patterson",
+    "leaderRole": "董事总经理",
+    "leaderQuote": "“大多数交易失败并非因为资金，而是因为在文件敲定之前，各方的一致性早已消失。”",
+    "leaderBio1": "Patterson 先生在澳大利亚、欧洲、美国和亚洲的初创及蓝筹科技企业拥有逾 20 年经验，涉及电信、IT、数字媒体、金融科技、房地产科技、私募股权、风险投资和公开资本市场。他以董事、顾问、高级业务领导者或投资者的身份与企业、投资者和管理团队合作，助力在整个亚太地区实现卓越成果。",
+    "leaderBio2": "他是澳大利亚首个受监管房地产投资平台 BrickX 的联合创始人兼前首席执行官，曾任多家上市公司董事，是金融牌照持有人（Financial Licence Holder）及负责经理（Responsible Manager），并且是澳大利亚公司董事协会（Australian Institute of Company Directors）的 graduate member。他拥有芝加哥大学布斯商学院的 MBA 学位和悉尼科技大学的计算机科学学士学位。",
+    "linkedin": "在 LinkedIn 上联系",
+    "marketEntryLabel": "Market Entry Experience",
+    "marketEntryAustralia": "Australia",
+    "marketEntryEurope": "Europe",
+    "marketEntryUS": "United States",
+    "marketEntryAsia": "Asia-Pacific",
+    "marketEntryNote": "Two decades guiding companies into new markets as director, investor and operator."
+  },
+  "form": {
+    "title": "登记意向",
+    "subtitle": "严格限于批发投资者",
+    "fullName": "全名 *",
+    "email": "电子邮箱 *",
+    "phone": "电话号码",
+    "company": "公司 / 基金",
+    "interestedOpportunity": "感兴趣的机会",
+    "generalEnquiry": "一般咨询",
+    "message": "留言",
+    "submit": "提交咨询",
+    "genericError": "发生错误。",
+    "submitError": "提交咨询失败",
+    "successTitle": "已收到您的咨询",
+    "successMessage": "感谢您的关注。我们的团队成员将尽快与您联系，协助处理您的请求。",
+    "submitAnother": "再次提交",
+    "invalidEmail": "请输入有效的电子邮箱地址。"
+  },
+  "footer": {
+    "sydneyOffice": "悉尼办公室",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Australia",
+    "contact": "联系我们",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "重要免责声明：",
+    "disclaimerText": "这是一项受监管的投资机会。本文所含信息属机密，仅面向 Corporations Act 2001 (Cth) 所定义的批发/成熟投资者。",
+    "generalAdviceLabel": "一般性建议警告：",
+    "generalAdviceText": "本网站信息属一般性质，并未考虑您的目标、财务状况或需求；过往表现并非未来表现的可靠指标；投资前请考虑寻求独立的财务建议。",
+    "noOfferLabel": "非要约：",
+    "noOfferText": "本网站的任何内容均不构成向零售投资者发出的证券要约；要约仅通过正式要约文件向符合资格的投资者作出。",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. 保留所有权利。"
+  },
+  "share": {
+    "button": "分享投资机会",
+    "shareOn": "分享至 {{platform}}"
+  },
+  "stickyCta": {
+    "label": "仅限批发投资者",
+    "title": "锁定您的份额",
+    "body": "两项进行中的交易：按先承诺先获配的原则优先分配。名额有限。",
+    "button": "登记意向",
+    "dismiss": "关闭"
+  },
+  "marketEntry": {
+    "label": "跨境咨询",
+    "title": "创始人与市场进入",
+    "body": "我们帮助金融、营销和IT企业、创始人、开发商及基金管理人在澳大利亚、新加坡、香港、马来西亚、越南、英国、美国、印度和印度尼西亚实现数字化扩张、融资与增长，凭借30余年的国际经验。",
+    "countries": [
+      "澳大利亚",
+      "新加坡",
+      "香港",
+      "马来西亚",
+      "越南",
+      "英国",
+      "美国",
+      "印度",
+      "印度尼西亚"
+    ],
+    "cta": "在LinkedIn上联系"
+  },
+  "chat": {
+    "button": "咨询顾问",
+    "title": "投资者顾问",
+    "greeting": "欢迎来到 Spartan Capital。请问您今天的需求是什么：投资、融资，还是了解我们的牌照与受托服务？",
+    "optionInvest": "我想投资",
+    "optionRaise": "我想融资",
+    "optionLicensing": "牌照与受托服务",
+    "placeholder": "输入消息…",
+    "error": "抱歉，出现错误。请重试或使用下方的咨询表单。",
+    "disclaimer": "仅供一般信息参考，不构成财务建议。"
+  }
+}

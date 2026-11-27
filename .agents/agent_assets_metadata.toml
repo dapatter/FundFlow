@@ -1,0 +1,160 @@
+uploads = []
+
+[[generated]]
+id = "fTrRNvMRt9YyQtoMKirZI"
+uri = "file://artifacts/spartan-capital/public/dragon-hero.png"
+type = "image"
+title = "cinematic-vietnamese-dragon-hero"
+
+[[generated]]
+id = "eRiLLbAdQLeMvbXZXzo-q"
+uri = "file://artifacts/spartan-capital/public/images/pdf/padel-court-action.png"
+type = "image"
+title = "padel court action players"
+
+[[generated]]
+id = "phnrIHtjOr4DR6vFoIDU2"
+uri = "file://artifacts/spartan-capital/public/images/pdf/padel-aerial.png"
+type = "image"
+title = "padel courts aerial tropical"
+
+[[generated]]
+id = "IMjQ2AZ4nrkZ47OT6otmq"
+uri = "file://artifacts/spartan-capital/public/images/pdf/padel-players.png"
+type = "image"
+title = "padel players celebration"
+
+[[generated]]
+id = "Zly5n8Alw-f-yYRel_hTf"
+uri = "file://artifacts/spartan-capital/public/images/pdf/padel-venue.png"
+type = "image"
+title = "padel venue Vietnam exterior"
+
+[[outputs]]
+id = "jJnzDsx4O4tXpNwKYsV4h"
+uri = "file://spartan-capital-pitchdeck.pdf"
+type = "pdf"
+title = "Spartan Capital — Pitch Deck (with clickable links)"
+logical_id = "fd3d34f7-84e0-4bad-bda2-9f3e4073b9fa"
+
+[[outputs]]
+id = "XUoOfcgBLehmxkUJo2f96"
+uri = "file://attached_assets/ethereal-ai.zip"
+type = "unspecified"
+title = "Ethereal.AI — master copy"
+description = "Fresh, up-to-date Ethereal.AI site including the new chat bot. Hand this to the Ethereal app's agent to bring the live site up to date."
+logical_id = "a9e77755-c477-411c-b75d-d2d68cdf561c"
+
+[[outputs]]
+id = "UMV79SnEWhGz7RiSjxiFV"
+uri = "file://attached_assets/spartan-investors.zip"
+type = "unspecified"
+title = "Spartan Capital portal (zip)"
+description = "Spartan Capital investor landing page — upload into a new Replit App's chat to deploy it standalone."
+logical_id = "3677c5ad-0256-4ec7-bad9-af95ab428860"
+
+[[outputs]]
+id = "DK6-LPVSpCpVaPC70ZHAm"
+uri = "file://attached_assets/investors-portal.zip"
+type = "unspecified"
+title = "Investor Portal — master copy"
+description = "Complete updated Spartan Capital investor portal (market entry section, flags, chat bot). Hand this to the investments app's agent to bring the live site up to date."
+logical_id = "0e876b53-81a9-4f64-b469-01641fd8ecba"
+
+[[outputs]]
+id = "XZvqvlDbNOPAVqDI5-JBc"
+uri = "file://attached_assets/shayne-arundell-polished.png"
+type = "image"
+title = "Shayne’s updated portrait"
+description = "Refined illustrated portrait, now used in the website preview."
+logical_id = "a8d481f3-97d5-4e6c-9e6d-6649e415ec83"
+content_hash = "sha256:9a2ac99b05564e4eecb6552f05c53610b15dd80655268280080892677c34aef1"
+size = 1332291
+mtime_ms = 1793178254303
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/a8d481f3-97d5-4e6c-9e6d-6649e415ec83/d04436bb-8800-40ca-a639-9cfde93b9e31"
+storage_version_token = "1793178290709908"
+content_type = "image/png"
+
+[[outputs]]
+id = "ajWZEX-3lJ39yQ8ZoteZK"
+uri = "file://attached_assets/darren-patterson-matching-portrait.png"
+type = "image"
+title = "Your matching illustrated portrait"
+description = "Created from your uploaded photo to match Shayne’s portrait style."
+logical_id = "1e0065fe-de0b-47bb-bafa-b5a414ada3d0"
+content_hash = "sha256:f8d7cf90902b9381d1112a61840adf4f9b95e11a4aba3aa28f76dc6849e4a93b"
+size = 1401736
+mtime_ms = 1793178395959
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/1e0065fe-de0b-47bb-bafa-b5a414ada3d0/93280624-8fc0-4fc3-bbb7-5dc5518c7093"
+storage_version_token = "1793178423801486"
+content_type = "image/png"
+
+[[outputs]]
+id = "rbI-nZvbfo6fFYI2UN-Q9"
+uri = "file://attached_assets/Ethereal_AI_Investment_Overview_1786018136058.pdf"
+type = "pdf"
+title = "Ethereal AI – Investment Overview (pitch deck)"
+description = "Investor pitch deck PDF for Ethereal AI."
+logical_id = "3157c9d9-231e-490f-834e-6b16676aab39"
+content_hash = "sha256:68165197ee2822f660d82fe9b8ebcbd2655943711aa9ac5c215f14515f354e05"
+size = 2095512
+mtime_ms = 1786018137303
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/3157c9d9-231e-490f-834e-6b16676aab39/9e6cb3ed-027c-4da9-981c-46ddb37f186a"
+storage_version_token = "1795708440090157"
+content_type = "application/pdf"
+
+[[outputs]]
+id = "UabrMQ-w49qf_2beBygyt"
+uri = "file://attached_assets/Ethereal_Presentation_270626_(2)_1786013796135.pdf"
+type = "pdf"
+title = "Ethereal AI – Presentation (27 Jun 2026)"
+description = "Shorter Ethereal presentation deck."
+logical_id = "a0cbe7de-14fc-4978-9d82-6f9734188168"
+content_hash = "sha256:260cebb3ca06ed7478a33aa937a1b9ff7b8b35d8ae1f1e0a86238cd685ec87a1"
+size = 172002
+mtime_ms = 1786013796591
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/a0cbe7de-14fc-4978-9d82-6f9734188168/91ae5fba-6a98-4550-99df-9e85be2ca136"
+storage_version_token = "1795708441452405"
+content_type = "application/pdf"
+
+[[outputs]]
+id = "Z-gsfnz_dEo7oSkHh71G0"
+uri = "file://attached_assets/Ethereal_AI_Capability_Presentation_1786013804170.pdf"
+type = "pdf"
+title = "Ethereal AI – Capability Presentation"
+description = "Full capability deck (54 MB)."
+logical_id = "52decb40-fc4b-4299-a668-00e8378f09cb"
+content_hash = "sha256:29caea63d97201a3e546003fb431e1447803d862da5ce3037e4646ee47bb7667"
+size = 54042526
+mtime_ms = 1786013925405
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/52decb40-fc4b-4299-a668-00e8378f09cb/d2ce79c7-4ed3-42e4-996f-f3045474fdbd"
+storage_version_token = "1795708444200042"
+content_type = "application/pdf"
+
+[[outputs]]
+id = "vv9toPD5mv6g51JWH3F4A"
+uri = "file://exports/Ethereal-AI-Pitch-Deck.pdf"
+type = "pdf"
+title = "Ethereal-AI-Pitch-Deck.pdf"
+description = "15-slide Ethereal AI investor pitch deck (PDF, 4.4 MB)."
+logical_id = "f578ca25-7ad1-4d9b-84da-9008e455bdf6"
+content_hash = "sha256:8f86f8e38c6945fe736a3598f6ec504fe498127b89f02db92a216cce5d36830d"
+size = 4407682
+mtime_ms = 1795709152185
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/f578ca25-7ad1-4d9b-84da-9008e455bdf6/10f31c5a-3732-4171-a183-2244113af1f1"
+storage_version_token = "1795710963621910"
+content_type = "application/pdf"
+
+[[outputs]]
+id = "MyrY927ulxzYU29nZkh6B"
+uri = "file://exports/Ethereal-AI-Investment-Overview.pdf"
+type = "pdf"
+title = "Ethereal-AI-Investment-Overview.pdf"
+description = "The exact PDF investors download after their request is approved (4 pages)."
+logical_id = "b27cf6ac-7fe6-4b47-ada7-86e727180bbf"
+content_hash = "sha256:bfa1eea0dccee22cd846ab0f70dff11f565fb333f5e95cc74249006d12f44dc5"
+size = 10625
+mtime_ms = 1795743389540
+storage_uri = "gcs://replit-rams-assets-pike/rams/assets/repl:6696d805-98cb-4f30-bba2-d831ec9ee538/b27cf6ac-7fe6-4b47-ada7-86e727180bbf/dace8261-0d02-4796-8ec6-08a7c44a056a"
+storage_version_token = "1795743404186028"
+content_type = "application/pdf"

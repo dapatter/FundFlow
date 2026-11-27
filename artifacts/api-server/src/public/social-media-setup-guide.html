@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Integration Setup Guide - VTNAM Sports</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        h2 {
+            color: #2563eb;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e7eb;
+            font-size: 24px;
+        }
+        h3 {
+            color: #374151;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .subtitle {
+            color: #6b7280;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+        .platform {
+            background: #f9fafb;
+            border-left: 4px solid #2563eb;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .uri-box {
+            background: #1f2937;
+            color: #10b981;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            margin: 10px 0;
+            overflow-x: auto;
+            border: 2px solid #374151;
+        }
+        .step {
+            background: white;
+            border: 1px solid #e5e7eb;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 6px;
+        }
+        .step-number {
+            background: #2563eb;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .success {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .error {
+            background: #fee2e2;
+            border-left: 4px solid #ef4444;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        code {
+            background: #f3f4f6;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .toc {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .toc li {
+            padding: 8px 0;
+        }
+        .copy-btn {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+        .copy-btn:hover {
+            background: #1d4ed8;
+        }
+        .secret-name {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Social Media Integration Setup Guide</h1>
+        <p class="subtitle">Complete setup instructions for Twitter, LinkedIn, and Facebook posting on VTNAM Sports</p>
+
+        <div class="success">
+            <h3 style="margin-top: 0;">🔗 All Callback URLs / Redirect URIs (Quick Reference)</h3>
+            <p style="margin-bottom: 15px;">Copy and paste these into your developer accounts:</p>
+            
+            <div style="margin: 15px 0;">
+                <strong>🐦 Twitter:</strong>
+                <div class="uri-box" style="margin-top: 5px;">https://vtnamsports.spartancapital.com.au/api/oauth/twitter/callback</div>
+                <div style="margin-top: 5px; font-size: 13px; color: #666;">
+                    <strong>Website URL:</strong>
+                    <code style="background: #f3f4f6; padding: 4px 8px; border-radius: 3px; margin-left: 5px;">https://vtnamsports.spartancapital.com.au</code>
+                </div>
+            </div>
+
+            <div style="margin: 15px 0;">
+                <strong>💼 LinkedIn:</strong>
+                <div class="uri-box" style="margin-top: 5px;">https://vtnamsports.spartancapital.com.au/api/oauth/linkedin-social/callback</div>
+            </div>
+
+            <div style="margin: 15px 0;">
+                <strong>📘 Facebook:</strong>
+                <div class="uri-box" style="margin-top: 5px;">https://vtnamsports.spartancapital.com.au/api/oauth/facebook-social/callback</div>
+            </div>
+        </div>
+
+        <div class="toc">
+            <h3>📋 Quick Navigation</h3>
+            <ul>
+                <li><a href="#twitter">🐦 Twitter (X) Setup</a></li>
+                <li><a href="#linkedin">💼 LinkedIn Setup</a></li>
+                <li><a href="#facebook">📘 Facebook Setup</a></li>
+                <li><a href="#testing">✅ Testing Your Setup</a></li>
+            </ul>
+        </div>
+
+        <!-- TWITTER SECTION -->
+        <h2 id="twitter">🐦 Twitter (X) Setup</h2>
+
+        <div class="platform">
+            <h3>Step 1: Create a Twitter Developer Account</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to <a href="https://developer.twitter.com/en/portal/dashboard" target="_blank">Twitter Developer Portal</a>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Sign in with your Twitter account
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Create a new Project (if you don't have one)
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                Create a new App inside your Project
+            </div>
+        </div>
+
+        <div class="platform">
+            <h3>Step 2: Set App Permissions to "Read and Write"</h3>
+            <div class="error">
+                <strong>🔴 CRITICAL:</strong> The #1 reason Twitter posting fails is incorrect permissions!
+            </div>
+            <div class="step">
+                <span class="step-number">1</span>
+                In your Twitter App, go to <strong>Settings</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Scroll to <strong>User authentication settings</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Click <strong>Edit</strong> or <strong>Set up</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                Under <strong>App permissions</strong>, select <strong>"Read and Write"</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">5</span>
+                For <strong>Type of App</strong>, select <strong>"Web App, Automated App or Bot"</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">6</span>
+                For <strong>Callback URI / Redirect URL</strong>, enter:
+            </div>
+        </div>
+
+        <div class="uri-box">
+https://vtnamsports.spartancapital.com.au/api/oauth/twitter/callback
+        </div>
+
+        <div class="platform">
+            <div class="step">
+                <span class="step-number">7</span>
+                For <strong>Website URL</strong>, enter:
+            </div>
+        </div>
+
+        <div class="uri-box">
+https://vtnamsports.spartancapital.com.au
+        </div>
+
+        <div class="platform">
+            <div class="step">
+                <span class="step-number">8</span>
+                Click <strong>Save</strong>
+            </div>
+        </div>
+
+        <div class="platform">
+            <h3>Step 3: Generate API Keys</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to <strong>Keys and tokens</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Under <strong>Consumer Keys</strong>, click <strong>Regenerate</strong> (or view if first time)
+                <br>Copy these values:
+                <ul style="margin-top: 10px;">
+                    <li>API Key (Consumer Key)</li>
+                    <li>API Secret (Consumer Secret)</li>
+                </ul>
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Under <strong>Authentication Tokens</strong>, click <strong>Regenerate</strong>
+                <br><strong style="color: #ef4444;">⚠️ You MUST regenerate these after changing permissions!</strong>
+                <br>Copy these values:
+                <ul style="margin-top: 10px;">
+                    <li>Access Token</li>
+                    <li>Access Token Secret</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="platform">
+            <h3>Step 4: Add Credentials to Replit Secrets</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                In Replit, click <strong>Tools</strong> → <strong>Secrets</strong> (or the lock icon 🔒)
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Add these 4 secrets:
+            </div>
+        </div>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+            <thead>
+                <tr style="background: #f3f4f6;">
+                    <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb;">Secret Name</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #e5e7eb;">Value From Twitter</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;"><span class="secret-name">TWITTER_CONSUMER_KEY</span></td>
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;">Your API Key (Consumer Key)</td>
+                </tr>
+                <tr style="background: #f9fafb;">
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;"><span class="secret-name">TWITTER_CONSUMER_SECRET</span></td>
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;">Your API Secret (Consumer Secret)</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;"><span class="secret-name">TWITTER_ACCESS_TOKEN</span></td>
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;">Your Access Token</td>
+                </tr>
+                <tr style="background: #f9fafb;">
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;"><span class="secret-name">TWITTER_ACCESS_TOKEN_SECRET</span></td>
+                    <td style="padding: 12px; border: 1px solid #e5e7eb;">Your Access Token Secret</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="success">
+            <strong>✅ Done!</strong> After adding all 4 secrets, restart your Replit app (Stop → Run) for the changes to take effect.
+        </div>
+
+        <!-- LINKEDIN SECTION -->
+        <h2 id="linkedin">💼 LinkedIn Setup</h2>
+
+        <div class="warning">
+            <strong>📌 Note:</strong> LinkedIn uses OAuth, so you'll connect it through the Admin Dashboard instead of manually adding credentials.
+        </div>
+
+        <div class="platform">
+            <h3>Step 1: Configure LinkedIn App (One-Time Setup)</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to <a href="https://www.linkedin.com/developers/apps" target="_blank">LinkedIn Developers</a>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Select your existing app (or create a new one)
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Go to <strong>Auth</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                Under <strong>OAuth 2.0 settings</strong>, add this Redirect URL:
+            </div>
+        </div>
+
+        <div class="uri-box">
+https://vtnamsports.spartancapital.com.au/api/oauth/linkedin-social/callback
+        </div>
+
+        <div class="platform">
+            <h3>Step 2: Enable Required Products</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                In your LinkedIn App, go to <strong>Products</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Request access to (or verify you have):
+                <ul style="margin-top: 10px; margin-left: 20px;">
+                    <li><strong>Sign In with LinkedIn using OpenID Connect</strong></li>
+                    <li><strong>Share on LinkedIn</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="platform">
+            <h3>Step 3: Connect LinkedIn from Admin Dashboard</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to your Admin Dashboard → <strong>Social Media</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Click <strong>"Connect LinkedIn"</strong> button
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Authorize the app when LinkedIn asks
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                You'll be redirected back to the Admin Dashboard
+            </div>
+        </div>
+
+        <div class="success">
+            <strong>✅ Done!</strong> LinkedIn is now connected and the status badge should show green.
+        </div>
+
+        <!-- FACEBOOK SECTION -->
+        <h2 id="facebook">📘 Facebook Setup</h2>
+
+        <div class="warning">
+            <strong>📌 Note:</strong> Facebook requires you to have a Facebook Page (not just a personal profile) to post. You must be an admin/manager of that Page.
+        </div>
+
+        <div class="platform">
+            <h3>Step 1: Configure Facebook App (One-Time Setup)</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to <a href="https://developers.facebook.com/apps" target="_blank">Facebook Developers</a>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Select your existing app
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                In the left sidebar, click <strong>Facebook Login</strong> → <strong>Settings</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                Scroll to <strong>Valid OAuth Redirect URIs</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">5</span>
+                Add this URL (each on a separate line):
+            </div>
+        </div>
+
+        <div class="uri-box">
+https://vtnamsports.spartancapital.com.au/api/oauth/facebook-social/callback
+        </div>
+
+        <div class="step" style="margin-top: 10px;">
+            <span class="step-number">6</span>
+            Make sure <strong>Client OAuth Login</strong> is turned <strong>ON</strong>
+        </div>
+        <div class="step">
+            <span class="step-number">7</span>
+            Make sure <strong>Web OAuth Login</strong> is turned <strong>ON</strong>
+        </div>
+        <div class="step">
+            <span class="step-number">8</span>
+            Click <strong>Save Changes</strong> at the bottom
+        </div>
+
+        <div class="platform">
+            <h3>Step 2: Create a Facebook Page (if you don't have one)</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to <a href="https://www.facebook.com/pages/create" target="_blank">facebook.com/pages/create</a>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Create a Page for your business/brand
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Make sure you're an <strong>Admin</strong> of the Page
+            </div>
+        </div>
+
+        <div class="platform">
+            <h3>Step 3: Connect Facebook from Admin Dashboard</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to your Admin Dashboard → <strong>Social Media</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Click <strong>"Connect Facebook"</strong> button
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                When prompted, <strong>select the Page</strong> you want to post to
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                Authorize all requested permissions
+            </div>
+            <div class="step">
+                <span class="step-number">5</span>
+                You'll be redirected back to the Admin Dashboard
+            </div>
+        </div>
+
+        <div class="success">
+            <strong>✅ Done!</strong> Facebook is now connected and the status badge should show green.
+        </div>
+
+        <!-- TESTING SECTION -->
+        <h2 id="testing">✅ Testing Your Setup</h2>
+
+        <div class="platform">
+            <h3>Test Each Platform</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                Go to <strong>Admin Dashboard</strong> → <strong>Social Media</strong> tab
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Look at the <strong>Platform Connection Status</strong> card
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                All connected platforms should show a <strong style="color: #10b981;">green badge ✓</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                For Twitter, click <strong>"Test Connection"</strong> button
+                <ul style="margin-top: 10px; margin-left: 20px;">
+                    <li>✅ Success: Shows your Twitter username</li>
+                    <li>❌ Error: Shows the exact error message (use to troubleshoot)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="platform">
+            <h3>Try a Test Post</h3>
+            <div class="step">
+                <span class="step-number">1</span>
+                In the <strong>Create Social Media Post</strong> section, write a short test message
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                Select the platforms you want to test
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                Click <strong>"Post Now"</strong>
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                Check the <strong>Post History</strong> below
+                <ul style="margin-top: 10px; margin-left: 20px;">
+                    <li>✅ Status: "Posted" = Success!</li>
+                    <li>❌ Status: "Failed" = Check the error message</li>
+                </ul>
+            </div>
+            <div class="step">
+                <span class="step-number">5</span>
+                Verify the post appeared on Twitter/LinkedIn/Facebook
+            </div>
+        </div>
+
+        <!-- TROUBLESHOOTING -->
+        <h2>🔧 Common Issues & Solutions</h2>
+
+        <div class="error">
+            <h3 style="margin-top: 0;">Twitter: "Request failed with code 401"</h3>
+            <p><strong>Cause:</strong> App permissions are Read-only instead of Read and Write</p>
+            <p><strong>Solution:</strong> Change permissions to "Read and Write" then <strong>regenerate</strong> Access Token & Secret</p>
+        </div>
+
+        <div class="error">
+            <h3 style="margin-top: 0;">LinkedIn: "Invalid access token"</h3>
+            <p><strong>Cause:</strong> Token expired or LinkedIn not connected</p>
+            <p><strong>Solution:</strong> Click "Connect LinkedIn" button in Admin Dashboard</p>
+        </div>
+
+        <div class="error">
+            <h3 style="margin-top: 0;">Facebook: "No Facebook Pages Found"</h3>
+            <p><strong>Cause:</strong> You don't manage any Facebook Pages</p>
+            <p><strong>Solution:</strong> Create a Facebook Page first, then reconnect</p>
+        </div>
+
+        <div class="error">
+            <h3 style="margin-top: 0;">Facebook: "This redirect failed..."</h3>
+            <p><strong>Cause:</strong> Redirect URI not whitelisted in Facebook App</p>
+            <p><strong>Solution:</strong> Add the redirect URI to Facebook Login Settings (see Facebook section above)</p>
+        </div>
+
+        <div class="success" style="margin-top: 40px; padding: 20px;">
+            <h3 style="margin: 0 0 10px 0;">✅ Setup Complete!</h3>
+            <p>Once all three platforms show green badges in the Admin Dashboard, you're ready to start posting to Twitter, LinkedIn, and Facebook with images!</p>
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background: #f3f4f6; border-radius: 6px; text-align: center;">
+            <p style="color: #6b7280; font-size: 14px;">
+                Need help? Check the Platform Connection Status in <a href="/admin?tab=social">Admin Dashboard → Social Media</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

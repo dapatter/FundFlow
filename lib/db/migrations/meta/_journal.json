@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1782971275578,
+      "tag": "0000_absent_penance",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1786029442988,
+      "tag": "0001_friendly_silvermane",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1786438800000,
+      "tag": "0002_crm_contact_provenance",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1786446000000,
+      "tag": "0003_drop_hubspot_emails",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1786532400000,
+      "tag": "0004_ethereal_data_room_downloads",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1788442800000,
+      "tag": "0005_contacts_source_email_index",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1788529200000,
+      "tag": "0006_ethereal_pitch_deck_phone",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1788620400000,
+      "tag": "0007_ethereal_aml_kyc",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/investors/"
+title = "Spartan Capital Command Central"
+description = "Master landing page for Spartan Capital Management's investor platform. Showcases current and past capital raises as investment-banking style tombstones, with links through to each live deal portal (VTNAM Sports, Ethereal.AI). Serves as the gateway link from www.spartancapital.com.au."
+version = "1.0.0"
+id = "artifacts/investors"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/investors/" ]
+localPort = 22113
+
+[services.development]
+run = "pnpm --filter @workspace/investors run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/investors", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/investors/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22113"
+BASE_PATH = "/investors/"

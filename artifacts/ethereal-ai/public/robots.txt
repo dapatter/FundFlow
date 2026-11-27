@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://etherealai.spartancapital.com.au/sitemap.xml

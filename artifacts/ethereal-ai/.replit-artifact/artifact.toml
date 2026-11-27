@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/ethereal-ai/"
+title = "Ethereal.AI  - Front End"
+description = "Investor portal for Ethereal.AI — Australia's first sovereign AI-as-a-Service platform. Features a branded landing page for investors to register interest, a token-gated pitch deck viewer with 15 slides and slide engagement analytics, and a full admin backend to manage investor enquiries and pitch deck access (approve/deny/revoke/extend). Promoter is Spartan Capital."
+version = "1.0.0"
+id = "artifacts/ethereal-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/ethereal-ai/" ]
+localPort = 20725
+
+[services.development]
+run = "pnpm --filter @workspace/ethereal-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ethereal-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ethereal-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20725"
+BASE_PATH = "/ethereal-ai/"

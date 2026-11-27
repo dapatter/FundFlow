@@ -1,0 +1,20 @@
+- [Email sending](email-sending.md) — Brevo REST API + SMTP both work as of Aug 2026 (earlier "invalid key" was stale); SPF+DKIM fixed Aug 8
+- [DB schema gaps](db-schema-gaps.md) — drizzle-kit push fails non-interactively; prod schema applied only by Publish flow; boot migrations need advisory lock (autoscale races)
+- [pdfkit esbuild](pdfkit-esbuild.md) — pdfkit + fontkit must be added to esbuild externals list or build crashes with @swc/helpers missing
+- [API server asset paths](api-server-asset-paths.md) — use __dirname not process.cwd() for static files; prod runs from workspace root so cwd is wrong
+- [Pitch deck URL format](pitch-deck-url-format.md) — use /pitch-deck?token=TOKEN not /?pitchAccess=TOKEN; admin was generating wrong URLs causing landing page redirect
+- [Standalone frontends](standalone-frontends.md) — consolidation LIVE: one deployment host-routes all 3 domains via gateway; old standalone apps retired after domain move
+- XAI_API_KEY has no credits (team unfunded) — Grok calls fail with permission-denied; site chat uses Replit AI Integrations OpenAI gateway instead
+- Drizzle raw sql``: ANY(${jsArray}) fails at runtime (malformed array literal) — use inArray() or IN with sql.join; db.execute rows are snake_case
+- [Site chat assistant](site-chat-assistant.md) — shared /api/chat grounding, signed lead-token gate, gpt-5.6-luna default (valid, verified)
+- [Social posting](social-posting.md) — scheduler needs atomic claim (autoscale double-post risk); verify X/LinkedIn creds live before promising auto-posting; Sydney-date math via Intl
+- [Opportunity email branding](opportunity-email-branding.md) — central admin stays neutral, but investor and admin emails must follow the originating opportunity brand
+- [Product admin parity](product-admin-parity.md) — shared investor features must appear consistently in Spartan, VTNAM and Ethereal sections, not be added to only one
+- [Ethereal DCF access](ethereal-dcf-access.md) — the complete model and quote schedules are NDA-only; public pages may use only caveated high-level inputs
+- [HubSpot not required](hubspot-not-required.md) — do not ask the user to connect HubSpot for this project.
+- [Spartan analytics](spartan-analytics.md) — Spartan's analytics property is distinct from shared reporting settings and other client tags.
+- [Analytics ID validation](analytics-id-validation.md) — distinguish O from zero; validate script loading and collection, not just tag presence.
+- [Enquiry persistence](enquiry-persistence.md) — never report success without saving; avoid autofill-sensitive traps that silently discard leads.
+- [Case study provenance](case-study-disclosures.md) — supplied examples are fictionalised composites, not completed transactions; preserve clear disclosures.
+- [Spartan legal entity](spartan-legal-entity.md) — Spartan is now Pty Ltd; retain the same ABN.
+- [Website content sources](website-content-sources.md) — leadership biography uses LinkedIn only; partner document belongs in GTM.

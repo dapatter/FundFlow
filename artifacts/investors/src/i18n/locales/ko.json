@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "플랫폼",
+    "services": "서비스",
+    "transactions": "거래 실적",
+    "approach": "접근 방식",
+    "contact": "문의",
+    "investorPortal": "투자자 포털"
+  },
+  "hero": {
+    "titleLine1": "사모 자본을,",
+    "titleLine2": "정밀하게 배치합니다.",
+    "subtitle": "도매 투자자를 위한 금융 자문. 비상장 펀드 및 부동산 개발사를 위한 MIS 및 수탁 서비스."
+  },
+  "platform": {
+    "item1Title": "도매 전용 위임",
+    "item1Body": "숙련된 투자자와 기관 투자자만을 위해 엄선하여 자본과 의도의 정합성을 보장합니다.",
+    "item2Title": "기관 수준의 실사",
+    "item2Body": "모든 기회에 엄격한 평가 프레임워크를 적용하며, 지속 가능한 경쟁 우위에 중점을 둡니다.",
+    "item3Title": "직접 접근",
+    "item3Body": "창업자 및 경영진과의 직접적인 관계, 그리고 우대 거래 조건을 제공합니다."
+  },
+  "tombstone": {
+    "recordNotice": "본 공고는 기록 목적으로만 게재됩니다",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "제안 보기",
+    "registerInterest": "관심 등록",
+    "promoter": {
+      "exclusiveAdvisor": "은(는) 다음 기업의 독점 기업 자문사로 선임되었습니다:",
+      "financialAdvisor": "은(는) 다음 기업의 독점 재무 자문사로 활동했습니다:"
+    },
+    "status": {
+      "OPEN": "진행 중",
+      "COMPLETED": "완료"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "주권형 AI-as-a-Service 플랫폼, Canberra Data Centres. Chair Capital과의 A$112M 기반 MOU.",
+      "amount": "A$12,000,000 브리지 라운드: 지분, 보통주",
+      "returns": "기본 시나리오 IRR 29.9% · 낙관 시나리오 약 40% 이상 · 회수 기간 5~7년"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "파델 테니스 확장, 베트남",
+      "amount": "목표 조달액 A$2,500,000: 최소 투자금 A$50,000",
+      "returns": "목표 IRR 20.41% · 시장 CAGR 26%"
+    },
+    "completed": {
+      "companyName": "요청 시 세부 정보 제공",
+      "description": "실물 자산에 대한 전략적 인수",
+      "amount": "비공개"
+    }
+  },
+  "services": {
+    "sectionTitle": "MIS 및 수탁 서비스",
+    "sectionSubtitle": "펀드 매니저 및 부동산 개발사를 위한",
+    "cta": "귀사의 구조에 대해 상의하기",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "증권, 부채, managed investment schemes 및 파생상품 분야에서 인가를 받았습니다. 다양한 유형의 managed investment schemes 운영을 원하는 분들을 위한 구조화 및 중개 서비스를 제공합니다.",
+    "item2Title": "수탁 서비스",
+    "item2Body": "부동산 개발사, 비상장 펀드 및 부동산 펀드를 위한 수탁 및 중개 서비스: 귀사의 투자 기구가 필요로 하는 인가된 인프라를 제공합니다.",
+    "item3Title": "AFSL 라이선스 및 상품 설계",
+    "item3Body": "펀드 매니저, 핀테크 스타트업, 부동산 개발사 및 부동산 펀드를 위한 AFSL 라이선스 취득과 상품 설계를 최초 구조 설계부터 유통까지 지원합니다.",
+    "item4Title": "기업 자문 및 유통",
+    "item4Body": "증권 중개 그룹, 자문사, 컨설턴트, PR 및 IR 전문가와 협력하여 도매 투자자로부터의 거래와 투자를 촉진합니다."
+  },
+  "transactions": {
+    "sectionTitle": "주요 거래 실적",
+    "sectionSubtitle": "정밀한 실행의 기록",
+    "wholesaleBadge": "도매 투자자 전용",
+    "footnote": "추가 거래 이력은 적격 투자자의 요청 시 제공됩니다."
+  },
+  "about": {
+    "headlineLine1": "부티크의 정밀함.",
+    "headlineLine2": "기관 수준의 규모.",
+    "bodyBeforeHighlight": "2018년에 설립된 Spartan Capital Management는 기업, 창업자 및 투자자를 위한 기업 자문사로서, 다양한 산업 분야에 걸쳐 기업 자문 및 투자은행 서비스를 제공합니다. 당사는 ",
+    "bodyHighlight": "증권, 부채, managed investment schemes 및 파생상품",
+    "bodyAfterHighlight": " 분야에서 인가를 받았으며, 부동산, 광업, 주식 및 부채 자본시장, 파생상품 거래 업무 전반에 걸쳐 완전히 통합된 서비스를 오직 도매 시장 내에서만 제공합니다.",
+    "leadershipLabel": "리더십",
+    "leaderName": "대런 패터슨",
+    "leaderRole": "대표이사",
+    "leaderQuote": "“대부분의 거래는 자금 때문에 무산되지 않습니다. 서류가 정리되기 훨씬 전에 정합성이 사라지기 때문에 무산됩니다.”",
+    "leaderBio1": "패터슨 씨는 호주, 유럽, 미국, 아시아에 걸쳐 스타트업 및 우량 기술 기업에서 20년 이상의 경험을 보유하고 있으며, 통신, IT, 디지털 미디어, 핀테크, 프롭테크, 사모펀드, 벤처캐피털, 공개 자본시장을 아우릅니다. 그는 이사, 컨설턴트, 고위 비즈니스 리더 또는 투자자로서 기업, 투자자, 경영진과 협력하여 APAC 전역에서 탁월한 성과를 이끌어냅니다.",
+    "leaderBio2": "그는 호주 최초의 규제 대상 부동산 투자 플랫폼인 BrickX의 공동 창업자이자 전 CEO이며, 여러 상장 기업의 이사회에서 활동했고, Financial Licence Holder이자 Responsible Manager이며 Australian Institute of Company Directors의 graduate member입니다. University of Chicago Booth School of Business에서 MBA를, University of Technology Sydney에서 컴퓨터 과학 학사 학위를 취득했습니다.",
+    "linkedin": "LinkedIn에서 연결하기",
+    "marketEntryLabel": "Market Entry Experience",
+    "marketEntryAustralia": "Australia",
+    "marketEntryEurope": "Europe",
+    "marketEntryUS": "United States",
+    "marketEntryAsia": "Asia-Pacific",
+    "marketEntryNote": "Two decades guiding companies into new markets as director, investor and operator."
+  },
+  "form": {
+    "title": "관심 등록",
+    "subtitle": "도매 투자자 전용",
+    "fullName": "성명 *",
+    "email": "이메일 주소 *",
+    "phone": "전화번호",
+    "company": "회사 / 펀드",
+    "interestedOpportunity": "관심 있는 기회",
+    "generalEnquiry": "일반 문의",
+    "message": "메시지",
+    "submit": "문의 제출",
+    "genericError": "오류가 발생했습니다.",
+    "submitError": "문의를 제출하지 못했습니다",
+    "successTitle": "문의가 접수되었습니다",
+    "successMessage": "관심을 가져 주셔서 감사합니다. 저희 팀원이 곧 연락드려 요청 사항을 도와드리겠습니다.",
+    "submitAnother": "다른 문의 제출",
+    "invalidEmail": "유효한 이메일 주소를 입력해 주세요."
+  },
+  "footer": {
+    "sydneyOffice": "시드니 사무소",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Australia",
+    "contact": "문의",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "중요 고지 사항:",
+    "disclaimerText": "본 건은 규제 대상 투자 기회입니다. 여기에 포함된 정보는 기밀이며, Corporations Act 2001 (Cth)에 정의된 도매/숙련 투자자만을 대상으로 합니다.",
+    "generalAdviceLabel": "일반 자문 경고:",
+    "generalAdviceText": "본 웹사이트의 정보는 일반적인 성격의 것으로 귀하의 목표, 재무 상황 또는 필요를 고려하지 않습니다. 과거 실적은 미래 실적을 신뢰할 수 있게 나타내는 지표가 아닙니다. 투자 전에 독립적인 금융 자문을 구하는 것을 고려하십시오.",
+    "noOfferLabel": "청약 아님:",
+    "noOfferText": "본 사이트의 어떤 내용도 소매 투자자에 대한 증권의 청약을 구성하지 않습니다. 청약은 적격 투자자에게 정식 청약 문서를 통해서만 이루어집니다.",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. All rights reserved."
+  },
+  "share": {
+    "button": "기회 공유하기",
+    "shareOn": "{{platform}}에서 공유"
+  },
+  "stickyCta": {
+    "label": "도매 투자자 전용",
+    "title": "배정 물량을 확보하세요",
+    "body": "진행 중인 거래 2건: 약정 순서에 따른 우선 배정. 수량 한정.",
+    "button": "관심 등록",
+    "dismiss": "닫기"
+  },
+  "marketEntry": {
+    "label": "크로스보더 자문",
+    "title": "창업자 지원 및 시장 진출",
+    "body": "호주, 싱가포르, 홍콩, 말레이시아, 베트남, 영국, 미국, 인도, 인도네시아에서 금융·마케팅·IT 기업, 창업자, 개발사, 펀드 매니저의 디지털 확장, 자금 조달, 성장을 30년 이상의 국제 경험으로 지원합니다.",
+    "countries": [
+      "호주",
+      "싱가포르",
+      "홍콩",
+      "말레이시아",
+      "베트남",
+      "영국",
+      "미국",
+      "인도",
+      "인도네시아"
+    ],
+    "cta": "LinkedIn에서 연결하기"
+  },
+  "chat": {
+    "button": "컨시어지",
+    "title": "투자자 컨시어지",
+    "greeting": "Spartan Capital에 오신 것을 환영합니다. 오늘 어떤 도움이 필요하신가요: 투자, 자금 조달, 아니면 라이선스 및 수탁 서비스인가요?",
+    "optionInvest": "투자하고 싶습니다",
+    "optionRaise": "자금을 조달하고 싶습니다",
+    "optionLicensing": "라이선스 및 수탁 서비스",
+    "placeholder": "메시지를 입력하세요…",
+    "error": "죄송합니다. 오류가 발생했습니다. 다시 시도하거나 아래 문의 양식을 이용해 주세요.",
+    "disclaimer": "일반 정보 제공용이며 금융 자문이 아닙니다."
+  }
+}

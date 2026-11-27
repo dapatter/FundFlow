@@ -1,0 +1,42 @@
+kind = "web"
+previewPath = "/"
+title = "VTNAM Sport Management LLC - Front End"
+version = "1.0.0"
+id = "artifacts/spartan-capital"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25226
+
+[services.development]
+run = "pnpm --filter @workspace/spartan-capital run dev"
+
+[services.production]
+
+[services.production.build]
+args = [ "bash", "-lc", "pnpm --filter @workspace/spartan-capital run build && pnpm --filter @workspace/ethereal-ai run build:root && pnpm --filter @workspace/investors run build:root" ]
+
+[services.production.build.env]
+BASE_PATH = "/"
+PORT = "25226"
+NODE_ENV = "production"
+
+[services.production.run]
+args = [ "node", "artifacts/spartan-capital/gateway/server.mjs" ]
+
+[services.production.run.env]
+PORT = "25226"
+NODE_ENV = "production"
+
+[services.production.health.startup]
+path = "/healthz"
+
+[services.env]
+PORT = "25226"
+BASE_PATH = "/"

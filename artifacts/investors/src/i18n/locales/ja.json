@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "プラットフォーム",
+    "services": "サービス",
+    "transactions": "取引実績",
+    "approach": "アプローチ",
+    "contact": "お問い合わせ",
+    "investorPortal": "投資家ポータル"
+  },
+  "hero": {
+    "titleLine1": "プライベートキャピタルを、",
+    "titleLine2": "的確に配置する。",
+    "subtitle": "ホールセール投資家向けの金融アドバイザリー。非上場ファンドおよび不動産開発事業者向けのMIS・受託者サービス。"
+  },
+  "platform": {
+    "item1Title": "ホールセール限定のマンデート",
+    "item1Body": "洗練された投資家および機関投資家のみを対象に厳選し、資本と意図の整合性を確保します。",
+    "item2Title": "機関投資家水準のデューデリジェンス",
+    "item2Body": "あらゆる機会に厳格な評価フレームワークを適用し、持続的な競争優位性に重点を置きます。",
+    "item3Title": "ダイレクトアクセス",
+    "item3Body": "創業者や経営陣との直接的な関係、そして優遇された取引条件を提供します。"
+  },
+  "tombstone": {
+    "recordNotice": "本告知は記録目的でのみ掲載されるものです",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "案件を見る",
+    "registerInterest": "関心を登録",
+    "promoter": {
+      "exclusiveAdvisor": "は、以下の企業の独占的コーポレートアドバイザーとして任命されています：",
+      "financialAdvisor": "は、以下の企業の独占的ファイナンシャルアドバイザーを務めました："
+    },
+    "status": {
+      "OPEN": "募集中",
+      "COMPLETED": "完了"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "ソブリンAI-as-a-Serviceプラットフォーム、Canberra Data Centres。Chair Capitalとの1億1,200万豪ドルの基盤的MOU。",
+      "amount": "1,200万豪ドルのブリッジラウンド: 普通株式（エクイティ）",
+      "returns": "ベースケースIRR 29.9% ・ 強気ケース約40%超 ・ エグジット期間5〜7年"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "パデルテニス事業の拡大、ベトナム",
+      "amount": "目標調達額250万豪ドル: 最低投資額5万豪ドル",
+      "returns": "目標IRR 20.41% ・ 市場CAGR 26%"
+    },
+    "completed": {
+      "companyName": "詳細はご請求に応じて開示",
+      "description": "実物資産における戦略的買収",
+      "amount": "非開示"
+    }
+  },
+  "services": {
+    "sectionTitle": "MIS・受託者サービス",
+    "sectionSubtitle": "ファンドマネージャーおよび不動産開発事業者向け",
+    "cta": "ストラクチャーについてご相談ください",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "証券、負債、managed investment schemes、デリバティブについて認可を受けています。さまざまな種類のmanaged investment schemesの運営を希望される方に対し、ストラクチャリングおよび仲介サービスを提供します。",
+    "item2Title": "受託者サービス",
+    "item2Body": "不動産開発事業者、非上場ファンド、不動産ファンド向けの受託者・仲介サービス。お客様のビークルが必要とする認可済みのインフラを提供します。",
+    "item3Title": "AFSLライセンス取得・プロダクトデザイン",
+    "item3Body": "ファンドマネージャー、フィンテックスタートアップ、不動産開発事業者、不動産ファンド向けのAFSLライセンス取得およびプロダクトデザインを、最初のストラクチャーから販売に至るまで支援します。",
+    "item4Title": "コーポレートアドバイザリー・販売",
+    "item4Body": "証券ブローカーグループ、アドバイザー、コンサルタント、PR・IRの専門家と連携し、ホールセール投資家からの取引・投資を円滑に進めます。"
+  },
+  "transactions": {
+    "sectionTitle": "厳選された取引実績",
+    "sectionSubtitle": "的確な執行の実績",
+    "wholesaleBadge": "ホールセール投資家限定",
+    "footnote": "追加の取引実績は、適格投資家のご請求に応じて開示いたします。"
+  },
+  "about": {
+    "headlineLine1": "ブティックの精緻さ。",
+    "headlineLine2": "機関投資家の規模。",
+    "bodyBeforeHighlight": "2018年に設立されたSpartan Capital Managementは、企業、創業者、投資家に対するコーポレートアドバイザーであり、幅広いセクターにわたってコーポレートアドバイザリーおよび投資銀行業務を提供しています。当社は",
+    "bodyHighlight": "証券、負債、managed investment schemes、デリバティブ",
+    "bodyAfterHighlight": "について認可を受けており、不動産、鉱業、株式・負債資本市場、デリバティブ取引業務にわたる完全に統合されたサービスを、ホールセール市場に限定して提供しています。",
+    "leadershipLabel": "リーダーシップ",
+    "leaderName": "ダレン・パターソン",
+    "leaderRole": "マネージング・ディレクター",
+    "leaderQuote": "「ほとんどの取引は資金調達が原因で頓挫するのではありません。書類が整うずっと前に、整合性が失われることで頓挫するのです。」",
+    "leaderBio1": "パターソン氏は、オーストラリア、欧州、米国、アジアにおいて、スタートアップおよびブルーチップのテクノロジー企業で20年以上の経験を有し、通信、IT、デジタルメディア、フィンテック、プロップテック、プライベートエクイティ、ベンチャーキャピタル、公開資本市場に及びます。取締役、コンサルタント、上級ビジネスリーダー、または投資家として企業、投資家、経営陣と関わり、APAC全域で卓越した成果の実現を支援しています。",
+    "leaderBio2": "同氏は、オーストラリア初の規制対象不動産投資プラットフォームであるBrickXの共同創業者兼元CEOであり、複数の上場企業の取締役を歴任し、Financial Licence HolderおよびResponsible Managerであるとともに、Australian Institute of Company Directorsのgraduate memberです。University of Chicago Booth School of BusinessのMBAおよびUniversity of Technology Sydneyのコンピュータサイエンス学士号を取得しています。",
+    "linkedin": "LinkedInでつながる",
+    "marketEntryLabel": "Market Entry Experience",
+    "marketEntryAustralia": "Australia",
+    "marketEntryEurope": "Europe",
+    "marketEntryUS": "United States",
+    "marketEntryAsia": "Asia-Pacific",
+    "marketEntryNote": "Two decades guiding companies into new markets as director, investor and operator."
+  },
+  "form": {
+    "title": "関心を登録",
+    "subtitle": "ホールセール投資家に限定",
+    "fullName": "氏名 *",
+    "email": "メールアドレス *",
+    "phone": "電話番号",
+    "company": "会社 / ファンド",
+    "interestedOpportunity": "関心のある案件",
+    "generalEnquiry": "一般のお問い合わせ",
+    "message": "メッセージ",
+    "submit": "問い合わせを送信",
+    "genericError": "エラーが発生しました。",
+    "submitError": "問い合わせの送信に失敗しました",
+    "successTitle": "お問い合わせを受け付けました",
+    "successMessage": "ご関心をお寄せいただきありがとうございます。担当者より、まもなくご連絡のうえご要望に対応いたします。",
+    "submitAnother": "別の問い合わせを送信",
+    "invalidEmail": "有効なメールアドレスを入力してください。"
+  },
+  "footer": {
+    "sydneyOffice": "シドニーオフィス",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Australia",
+    "contact": "お問い合わせ",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "重要な免責事項：",
+    "disclaimerText": "これは規制対象の投資機会です。本書に記載された情報は機密であり、Corporations Act 2001 (Cth)に定義されるホールセール／洗練された投資家のみを対象としています。",
+    "generalAdviceLabel": "一般的助言に関する警告：",
+    "generalAdviceText": "本ウェブサイトの情報は一般的な性質のものであり、お客様の目的、財務状況、ニーズを考慮したものではありません。過去の実績は将来の実績を確実に示すものではありません。投資の前に独立した金融アドバイスを求めることをご検討ください。",
+    "noOfferLabel": "勧誘ではありません：",
+    "noOfferText": "本サイト上のいかなる内容も、リテール投資家に対する証券の募集を構成するものではありません。募集は、適格投資家に対して正式な募集書類を通じてのみ行われます。",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. All rights reserved."
+  },
+  "share": {
+    "button": "案件を共有",
+    "shareOn": "{{platform}}で共有"
+  },
+  "stickyCta": {
+    "label": "ホールセール投資家限定",
+    "title": "配分枠を確保する",
+    "body": "募集中の取引が2件: コミット順の優先配分。数量には限りがあります。",
+    "button": "関心を登録",
+    "dismiss": "閉じる"
+  },
+  "marketEntry": {
+    "label": "クロスボーダー・アドバイザリー",
+    "title": "創業者支援と市場参入",
+    "body": "オーストラリア、シンガポール、香港、マレーシア、ベトナム、イギリス、アメリカ、インド、インドネシアにおいて、金融・マーケティング・IT企業、創業者、デベロッパー、ファンドマネージャーのデジタル展開、資金調達、成長を30年以上の国際経験で支援します。",
+    "countries": [
+      "オーストラリア",
+      "シンガポール",
+      "香港",
+      "マレーシア",
+      "ベトナム",
+      "イギリス",
+      "アメリカ",
+      "インド",
+      "インドネシア"
+    ],
+    "cta": "LinkedInでつながる"
+  },
+  "chat": {
+    "button": "コンシェルジュ",
+    "title": "投資家コンシェルジュ",
+    "greeting": "Spartan Capitalへようこそ。本日はどのようなご用件でしょうか: 投資、資金調達、またはライセンス・受託サービスについてですか？",
+    "optionInvest": "投資したい",
+    "optionRaise": "資金調達したい",
+    "optionLicensing": "ライセンス・受託サービス",
+    "placeholder": "メッセージを入力…",
+    "error": "申し訳ありません、エラーが発生しました。もう一度お試しいただくか、下のお問い合わせフォームをご利用ください。",
+    "disclaimer": "一般的な情報提供のみであり、金融アドバイスではありません。"
+  }
+}

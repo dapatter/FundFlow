@@ -1,0 +1,717 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: crm
+    description: CRM operations
+  - name: client
+    description: Client portal (deal-scoped) operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /crm/stats:
+    get:
+      operationId: getCrmStats
+      tags: [crm]
+      summary: CRM overview stats
+      responses:
+        "200":
+          description: Stats
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CrmStats"
+
+  /crm/deals:
+    get:
+      operationId: getCrmDeals
+      tags: [crm]
+      summary: List all deals
+      responses:
+        "200":
+          description: Deal list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Deal"
+
+  /crm/contacts:
+    get:
+      operationId: getCrmContacts
+      tags: [crm]
+      summary: List contacts with optional deal filter
+      parameters:
+        - name: dealSlug
+          in: query
+          schema:
+            type: string
+        - name: source
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+        - name: offset
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Contact list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CrmContactList"
+
+  /crm/contacts/{id}:
+    get:
+      operationId: getCrmContact
+      tags: [crm]
+      summary: Get single contact with deal tags
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Contact detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CrmContactDetail"
+
+  /crm/sync/surfe:
+    post:
+      operationId: syncSurfe
+      tags: [crm]
+      summary: Pull contacts from Surfe into central DB
+      responses:
+        "200":
+          description: Sync result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SyncResult"
+
+  /chat:
+    post:
+      operationId: siteChat
+      tags: [chat]
+      summary: Public AI assistant chat for the marketing/investor sites
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatRequest"
+      responses:
+        "200":
+          description: Assistant reply
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ChatResponse"
+
+  /crm/sync/folk:
+    post:
+      operationId: syncFolk
+      tags: [crm]
+      summary: Pull people from Folk into central DB
+      responses:
+        "200":
+          description: Sync result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SyncResult"
+
+  /crm/sync/brevo:
+    post:
+      operationId: syncBrevo
+      tags: [crm]
+      summary: Push all contacts to Brevo lists
+      responses:
+        "200":
+          description: Sync result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SyncResult"
+
+  /crm/campaigns:
+    get:
+      operationId: getCrmCampaigns
+      tags: [crm]
+      summary: List email campaigns
+      responses:
+        "200":
+          description: Campaign list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/CrmCampaign"
+    post:
+      operationId: createCrmCampaign
+      tags: [crm]
+      summary: Create and send a campaign to a deal audience
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CrmCampaignInput"
+      responses:
+        "200":
+          description: Campaign send result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CrmCampaignSendResult"
+
+  /client/login:
+    post:
+      operationId: clientLogin
+      tags: [client]
+      summary: Client portal login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ClientLoginInput"
+      responses:
+        "200":
+          description: Session
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ClientSession"
+
+  /client/logout:
+    post:
+      operationId: clientLogout
+      tags: [client]
+      summary: Client portal logout
+      responses:
+        "200":
+          description: Logged out
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ClientSession"
+
+  /client/session:
+    get:
+      operationId: getClientSession
+      tags: [client]
+      summary: Current client session
+      responses:
+        "200":
+          description: Session state
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ClientSession"
+
+  /client/stats:
+    get:
+      operationId: getClientStats
+      tags: [client]
+      summary: Deal-scoped stats for the logged-in client
+      responses:
+        "200":
+          description: Stats
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ClientStats"
+
+  /client/contacts:
+    get:
+      operationId: getClientContacts
+      tags: [client]
+      summary: Deal-scoped contact list for the logged-in client
+      parameters:
+        - name: dealSlug
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+        - name: limit
+          in: query
+          schema:
+            type: integer
+        - name: offset
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Contact list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CrmContactList"
+
+  /client/contacts/{id}:
+    get:
+      operationId: getClientContact
+      tags: [client]
+      summary: Deal-scoped contact detail
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Contact detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CrmContactDetail"
+
+  /crm/client-users:
+    get:
+      operationId: getClientUsers
+      tags: [crm]
+      summary: List client portal accounts (master admin)
+      responses:
+        "200":
+          description: Client user list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ClientUser"
+    post:
+      operationId: createClientUser
+      tags: [crm]
+      summary: Create a client portal account (master admin)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ClientUserInput"
+      responses:
+        "200":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ClientUser"
+
+  /crm/client-users/{id}:
+    patch:
+      operationId: updateClientUser
+      tags: [crm]
+      summary: Update a client portal account (master admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ClientUserUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ClientUser"
+    delete:
+      operationId: deleteClientUser
+      tags: [crm]
+      summary: Delete a client portal account (master admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Deleted
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [success]
+                properties:
+                  success:
+                    type: boolean
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    CrmStats:
+      type: object
+      required: [totalContacts, byDeal, recentContacts, totalCampaigns]
+      properties:
+        totalContacts:
+          type: integer
+        totalCampaigns:
+          type: integer
+        byDeal:
+          type: array
+          items:
+            type: object
+            required: [dealName, dealSlug, count]
+            properties:
+              dealName:
+                type: string
+              dealSlug:
+                type: string
+              count:
+                type: integer
+        recentContacts:
+          type: array
+          items:
+            $ref: "#/components/schemas/CrmContact"
+
+    Deal:
+      type: object
+      required: [id, name, slug, active, createdAt]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        slug:
+          type: string
+        description:
+          type: ["string", "null"]
+        brevoListId:
+          type: ["integer", "null"]
+        active:
+          type: boolean
+        createdAt:
+          type: string
+
+    CrmContact:
+      type: object
+      required: [id, email, createdAt]
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        firstName:
+          type: ["string", "null"]
+        lastName:
+          type: ["string", "null"]
+        phone:
+          type: ["string", "null"]
+        company:
+          type: ["string", "null"]
+        jobTitle:
+          type: ["string", "null"]
+        linkedInUrl:
+          type: ["string", "null"]
+        country:
+          type: ["string", "null"]
+        leadStatus:
+          type: ["string", "null"]
+        surfeEnrichmentStatus:
+          type: ["string", "null"]
+        hubspotContactId:
+          type: ["string", "null"]
+        folkContactId:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+        deals:
+          type: array
+          items:
+            type: object
+            required: [dealName, dealSlug, source]
+            properties:
+              dealName:
+                type: string
+              dealSlug:
+                type: string
+              source:
+                type: string
+              taggedAt:
+                type: string
+
+    CrmContactDetail:
+      allOf:
+        - $ref: "#/components/schemas/CrmContact"
+
+    CrmContactList:
+      type: object
+      required: [contacts, total]
+      properties:
+        contacts:
+          type: array
+          items:
+            $ref: "#/components/schemas/CrmContact"
+        total:
+          type: integer
+
+    ChatMessage:
+      type: object
+      required: [role, content]
+      properties:
+        role:
+          type: string
+          enum: [user, assistant]
+        content:
+          type: string
+
+    ChatRequest:
+      type: object
+      required: [site, messages]
+      properties:
+        site:
+          type: string
+          enum: [vtnam, ethereal, investors]
+        messages:
+          type: array
+          items:
+            $ref: "#/components/schemas/ChatMessage"
+
+    ChatResponse:
+      type: object
+      required: [reply]
+      properties:
+        reply:
+          type: string
+
+    SyncResult:
+      type: object
+      required: [success, synced, failed, total]
+      properties:
+        success:
+          type: boolean
+        synced:
+          type: integer
+        failed:
+          type: integer
+        total:
+          type: integer
+        message:
+          type: ["string", "null"]
+
+    CrmCampaign:
+      type: object
+      required: [id, name, subject, status, createdAt]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        subject:
+          type: string
+        status:
+          type: string
+        totalRecipients:
+          type: ["integer", "null"]
+        delivered:
+          type: ["integer", "null"]
+        opened:
+          type: ["integer", "null"]
+        clicked:
+          type: ["integer", "null"]
+        sentAt:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    CrmCampaignInput:
+      type: object
+      required: [name, subject, htmlContent, dealSlug]
+      properties:
+        name:
+          type: string
+        subject:
+          type: string
+        htmlContent:
+          type: string
+        dealSlug:
+          type: string
+        fromName:
+          type: string
+        fromEmail:
+          type: string
+
+    ClientLoginInput:
+      type: object
+      required: [email, password]
+      properties:
+        email:
+          type: string
+        password:
+          type: string
+
+    ClientSession:
+      type: object
+      required: [authenticated]
+      properties:
+        authenticated:
+          type: boolean
+        email:
+          type: ["string", "null"]
+        name:
+          type: ["string", "null"]
+        deals:
+          type: array
+          items:
+            $ref: "#/components/schemas/ClientDealRef"
+
+    ClientDealRef:
+      type: object
+      required: [dealName, dealSlug]
+      properties:
+        dealName:
+          type: string
+        dealSlug:
+          type: string
+
+    ClientStats:
+      type: object
+      required: [totalLeads, byDeal, bySource, recentContacts]
+      properties:
+        totalLeads:
+          type: integer
+        byDeal:
+          type: array
+          items:
+            type: object
+            required: [dealName, dealSlug, count]
+            properties:
+              dealName:
+                type: string
+              dealSlug:
+                type: string
+              count:
+                type: integer
+        bySource:
+          type: array
+          items:
+            type: object
+            required: [source, count]
+            properties:
+              source:
+                type: string
+              count:
+                type: integer
+        recentContacts:
+          type: array
+          items:
+            $ref: "#/components/schemas/CrmContact"
+
+    ClientUser:
+      type: object
+      required: [id, email, active, createdAt, deals]
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        name:
+          type: ["string", "null"]
+        active:
+          type: boolean
+        lastLoginAt:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+        deals:
+          type: array
+          items:
+            $ref: "#/components/schemas/ClientDealRef"
+
+    ClientUserInput:
+      type: object
+      required: [email, password, dealSlugs]
+      properties:
+        email:
+          type: string
+        password:
+          type: string
+        name:
+          type: string
+        dealSlugs:
+          type: array
+          items:
+            type: string
+
+    ClientUserUpdate:
+      type: object
+      properties:
+        password:
+          type: string
+        name:
+          type: string
+        active:
+          type: boolean
+        dealSlugs:
+          type: array
+          items:
+            type: string
+
+    CrmCampaignSendResult:
+      type: object
+      required: [success, sent, failed, campaignId]
+      properties:
+        success:
+          type: boolean
+        campaignId:
+          type: string
+        sent:
+          type: integer
+        failed:
+          type: integer

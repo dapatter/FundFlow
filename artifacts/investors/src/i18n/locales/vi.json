@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "Nền tảng",
+    "services": "Dịch vụ",
+    "transactions": "Giao dịch",
+    "approach": "Phương pháp",
+    "contact": "Liên hệ",
+    "investorPortal": "Cổng Nhà đầu tư"
+  },
+  "hero": {
+    "titleLine1": "Vốn tư nhân,",
+    "titleLine2": "phân bổ chính xác.",
+    "subtitle": "Tư vấn tài chính cho nhà đầu tư bán buôn. Dịch vụ MIS và ủy thác cho các quỹ chưa niêm yết và nhà phát triển bất động sản."
+  },
+  "platform": {
+    "item1Title": "Ủy nhiệm chỉ dành cho nhà đầu tư bán buôn",
+    "item1Body": "Được tuyển chọn dành riêng cho các nhà đầu tư sành sỏi và tổ chức, đảm bảo sự đồng nhất giữa vốn và mục tiêu.",
+    "item2Title": "Thẩm định cấp tổ chức",
+    "item2Body": "Áp dụng khuôn khổ đánh giá nghiêm ngặt cho mọi cơ hội, tập trung vào các lợi thế cạnh tranh bền vững.",
+    "item3Title": "Tiếp cận trực tiếp",
+    "item3Body": "Mối quan hệ trực tiếp với các nhà sáng lập, đội ngũ quản lý và các điều khoản giao dịch ưu đãi."
+  },
+  "tombstone": {
+    "recordNotice": "Thông báo này chỉ được đăng nhằm mục đích lưu hồ sơ",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "Xem cơ hội",
+    "registerInterest": "Đăng ký quan tâm",
+    "promoter": {
+      "exclusiveAdvisor": "đã được bổ nhiệm làm cố vấn doanh nghiệp độc quyền cho",
+      "financialAdvisor": "đã đóng vai trò cố vấn tài chính độc quyền cho"
+    },
+    "status": {
+      "OPEN": "ĐANG MỞ",
+      "COMPLETED": "ĐÃ HOÀN TẤT"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "Nền tảng AI-as-a-Service chủ quyền, Canberra Data Centres. Biên bản ghi nhớ nền tảng A$112M với Chair Capital.",
+      "amount": "Vòng bridge A$12.000.000: Vốn cổ phần, cổ phiếu phổ thông",
+      "returns": "IRR 29,9% ở kịch bản cơ sở · ~40%+ ở kịch bản lạc quan · thời hạn thoái vốn 5–7 năm"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "Mở rộng padel tennis, Việt Nam",
+      "amount": "Mục tiêu huy động A$2.500.000: Đầu tư tối thiểu A$50.000",
+      "returns": "IRR mục tiêu 20,41% · CAGR thị trường 26%"
+    },
+    "completed": {
+      "companyName": "Chi tiết cung cấp theo yêu cầu",
+      "description": "Thương vụ mua lại chiến lược trong tài sản thực",
+      "amount": "Không tiết lộ"
+    }
+  },
+  "services": {
+    "sectionTitle": "Dịch vụ MIS & Ủy thác",
+    "sectionSubtitle": "Dành cho nhà quản lý quỹ & nhà phát triển bất động sản",
+    "cta": "Trao đổi về cấu trúc của bạn",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "Được cấp phép trong lĩnh vực chứng khoán, nợ, managed investment schemes và phái sinh. Chúng tôi cung cấp dịch vụ cấu trúc và trung gian cho những đơn vị muốn vận hành nhiều loại managed investment schemes khác nhau.",
+    "item2Title": "Dịch vụ ủy thác",
+    "item2Body": "Dịch vụ ủy thác và trung gian cho nhà phát triển bất động sản, quỹ chưa niêm yết và quỹ bất động sản, cung cấp hạ tầng được cấp phép mà công cụ của bạn cần.",
+    "item3Title": "Cấp phép AFSL & Thiết kế sản phẩm",
+    "item3Body": "Cấp phép AFSL và thiết kế sản phẩm cho nhà quản lý quỹ, startup fintech, nhà phát triển bất động sản và quỹ bất động sản, từ cấu trúc đầu tiên cho đến khi phân phối.",
+    "item4Title": "Tư vấn doanh nghiệp & Phân phối",
+    "item4Body": "Chúng tôi phối hợp với các nhóm môi giới chứng khoán, cố vấn, chuyên gia tư vấn và chuyên gia PR & IR để hỗ trợ giao dịch và đầu tư từ các nhà đầu tư bán buôn."
+  },
+  "transactions": {
+    "sectionTitle": "Giao dịch tiêu biểu",
+    "sectionSubtitle": "Hồ sơ về sự thực thi chính xác",
+    "wholesaleBadge": "Chỉ dành cho nhà đầu tư bán buôn",
+    "footnote": "Lịch sử giao dịch bổ sung được cung cấp cho nhà đầu tư đủ điều kiện theo yêu cầu."
+  },
+  "about": {
+    "headlineLine1": "Sự chính xác tinh gọn.",
+    "headlineLine2": "Quy mô cấp tổ chức.",
+    "bodyBeforeHighlight": "Được thành lập năm 2018, Spartan Capital Management là cố vấn doanh nghiệp cho các công ty, nhà sáng lập và nhà đầu tư, cung cấp dịch vụ tư vấn doanh nghiệp và ngân hàng đầu tư trên nhiều lĩnh vực. Chúng tôi được cấp phép trong lĩnh vực ",
+    "bodyHighlight": "chứng khoán, nợ, managed investment schemes và phái sinh",
+    "bodyAfterHighlight": ", cung cấp bộ dịch vụ tích hợp trọn vẹn trên các mảng bất động sản, khai khoáng, thị trường vốn cổ phần và nợ, cùng hoạt động giao dịch phái sinh, chỉ trong thị trường bán buôn.",
+    "leadershipLabel": "Ban lãnh đạo",
+    "leaderName": "Darren Patterson",
+    "leaderRole": "Giám đốc Điều hành",
+    "leaderQuote": "“Hầu hết các thương vụ không đổ vỡ vì nguồn vốn. Chúng đổ vỡ vì sự đồng thuận biến mất từ rất lâu trước khi giấy tờ hoàn tất.”",
+    "leaderBio1": "Ông Patterson có hơn 20 năm kinh nghiệm với các công ty công nghệ khởi nghiệp và blue-chip tại Úc, châu Âu, Hoa Kỳ và châu Á, trải rộng trên viễn thông, CNTT, truyền thông số, fintech, proptech, private equity, đầu tư mạo hiểm và thị trường vốn đại chúng. Ông làm việc với các công ty, nhà đầu tư và đội ngũ quản lý với vai trò giám đốc, cố vấn, lãnh đạo doanh nghiệp cấp cao hoặc nhà đầu tư để mang lại những kết quả xuất sắc trên toàn khu vực APAC.",
+    "leaderBio2": "Ông là đồng sáng lập và cựu CEO của BrickX, nền tảng đầu tư bất động sản được quản lý đầu tiên của Úc, đã tham gia nhiều hội đồng quản trị công ty đại chúng, là Financial Licence Holder và Responsible Manager, đồng thời là graduate member của Australian Institute of Company Directors. Ông có bằng MBA của University of Chicago Booth School of Business và bằng Cử nhân Khoa học Máy tính của University of Technology Sydney.",
+    "linkedin": "Kết nối trên LinkedIn",
+    "marketEntryLabel": "Market Entry Experience",
+    "marketEntryAustralia": "Australia",
+    "marketEntryEurope": "Europe",
+    "marketEntryUS": "United States",
+    "marketEntryAsia": "Asia-Pacific",
+    "marketEntryNote": "Two decades guiding companies into new markets as director, investor and operator."
+  },
+  "form": {
+    "title": "Đăng ký quan tâm",
+    "subtitle": "Chỉ dành riêng cho nhà đầu tư bán buôn",
+    "fullName": "Họ và tên *",
+    "email": "Địa chỉ email *",
+    "phone": "Số điện thoại",
+    "company": "Công ty / Quỹ",
+    "interestedOpportunity": "Cơ hội quan tâm",
+    "generalEnquiry": "Yêu cầu chung",
+    "message": "Tin nhắn",
+    "submit": "Gửi yêu cầu",
+    "genericError": "Đã xảy ra lỗi.",
+    "submitError": "Không thể gửi yêu cầu",
+    "successTitle": "Đã nhận yêu cầu",
+    "successMessage": "Cảm ơn quý vị đã quan tâm. Một thành viên trong đội ngũ của chúng tôi sẽ sớm liên hệ để hỗ trợ yêu cầu của quý vị.",
+    "submitAnother": "Gửi yêu cầu khác",
+    "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ."
+  },
+  "footer": {
+    "sydneyOffice": "Văn phòng Sydney",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Australia",
+    "contact": "Liên hệ",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "Tuyên bố miễn trừ quan trọng:",
+    "disclaimerText": "Đây là một cơ hội đầu tư được quản lý. Thông tin trong tài liệu này là bảo mật và chỉ dành cho các nhà đầu tư bán buôn/sành sỏi theo định nghĩa của Corporations Act 2001 (Cth).",
+    "generalAdviceLabel": "Cảnh báo về lời khuyên chung:",
+    "generalAdviceText": "Thông tin trên trang web này mang tính chất chung và không xét đến mục tiêu, tình hình tài chính hay nhu cầu của quý vị; hiệu suất trong quá khứ không phải là chỉ báo đáng tin cậy cho hiệu suất trong tương lai; hãy cân nhắc tìm kiếm tư vấn tài chính độc lập trước khi đầu tư.",
+    "noOfferLabel": "Không phải chào bán:",
+    "noOfferText": "Không nội dung nào trên trang này cấu thành lời chào bán chứng khoán cho nhà đầu tư cá nhân; việc chào bán chỉ được thực hiện thông qua các tài liệu chào bán chính thức gửi tới nhà đầu tư đủ điều kiện.",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. Bảo lưu mọi quyền."
+  },
+  "share": {
+    "button": "Chia sẻ cơ hội",
+    "shareOn": "Chia sẻ trên {{platform}}"
+  },
+  "stickyCta": {
+    "label": "Chỉ dành cho nhà đầu tư bán buôn",
+    "title": "Bảo đảm phần phân bổ của bạn",
+    "body": "Hai giao dịch đang mở: phân bổ ưu tiên theo nguyên tắc cam kết trước. Số lượng có hạn.",
+    "button": "Đăng ký quan tâm",
+    "dismiss": "Đóng"
+  },
+  "marketEntry": {
+    "label": "Tư vấn xuyên biên giới",
+    "title": "Nhà sáng lập & Thâm nhập thị trường",
+    "body": "Chúng tôi giúp các công ty tài chính, marketing và CNTT, nhà sáng lập, nhà phát triển và nhà quản lý quỹ tại Úc, Singapore, Hồng Kông, Malaysia, Việt Nam, Vương quốc Anh, Hoa Kỳ, Ấn Độ và Indonesia mở rộng quy mô số, huy động vốn và tăng trưởng, với hơn 30 năm kinh nghiệm quốc tế.",
+    "countries": [
+      "Úc",
+      "Singapore",
+      "Hồng Kông",
+      "Malaysia",
+      "Việt Nam",
+      "Vương quốc Anh",
+      "Hoa Kỳ",
+      "Ấn Độ",
+      "Indonesia"
+    ],
+    "cta": "Kết nối trên LinkedIn"
+  },
+  "chat": {
+    "button": "Trợ lý",
+    "title": "Trợ lý Nhà đầu tư",
+    "greeting": "Chào mừng đến với Spartan Capital. Hôm nay quý vị quan tâm điều gì: đầu tư, huy động vốn, hay dịch vụ cấp phép và ủy thác của chúng tôi?",
+    "optionInvest": "Tôi muốn đầu tư",
+    "optionRaise": "Tôi muốn huy động vốn",
+    "optionLicensing": "Dịch vụ cấp phép & ủy thác",
+    "placeholder": "Nhập tin nhắn…",
+    "error": "Xin lỗi, đã xảy ra lỗi. Vui lòng thử lại hoặc dùng biểu mẫu liên hệ bên dưới.",
+    "disclaimer": "Chỉ là thông tin chung, không phải tư vấn tài chính."
+  }
+}

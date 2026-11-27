@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "platform": "Plattform",
+    "services": "Leistungen",
+    "transactions": "Transaktionen",
+    "approach": "Ansatz",
+    "contact": "Kontakt",
+    "investorPortal": "Investorenportal"
+  },
+  "hero": {
+    "titleLine1": "Privates Kapital,",
+    "titleLine2": "präzise platziert.",
+    "subtitle": "Finanzberatung für Großanleger. MIS- und Treuhanddienste für nicht börsennotierte Fonds und Immobilienentwickler."
+  },
+  "platform": {
+    "item1Title": "Mandate ausschließlich für Großanleger",
+    "item1Body": "Ausschließlich für erfahrene und institutionelle Anleger kuratiert, um die Übereinstimmung von Kapital und Zielsetzung sicherzustellen.",
+    "item2Title": "Due Diligence auf institutionellem Niveau",
+    "item2Body": "Strenge Bewertungsrahmen für jede Gelegenheit, mit Fokus auf dauerhafte Wettbewerbsvorteile.",
+    "item3Title": "Direkter Zugang",
+    "item3Body": "Unmittelbare Beziehungen zu Gründern, Managementteams und bevorzugte Transaktionskonditionen."
+  },
+  "tombstone": {
+    "recordNotice": "Diese Bekanntmachung erfolgt ausschließlich zu Dokumentationszwecken",
+    "spartanPrefix": "Spartan Capital",
+    "viewOffering": "Angebot ansehen",
+    "registerInterest": "Interesse bekunden",
+    "promoter": {
+      "exclusiveAdvisor": "wurde als exklusiver Unternehmensberater beauftragt für",
+      "financialAdvisor": "fungierte als exklusiver Finanzberater für"
+    },
+    "status": {
+      "OPEN": "OFFEN",
+      "COMPLETED": "ABGESCHLOSSEN"
+    }
+  },
+  "deals": {
+    "ethereal": {
+      "companyName": "Ethereal.AI Pty Ltd",
+      "description": "Souveräne AI-as-a-Service-Plattform, Canberra Data Centres. A$112M Chair Capital Eckstein-MOU.",
+      "amount": "A$12.000.000 Bridge-Runde: Eigenkapital, Stammaktien",
+      "returns": "29,9% IRR im Basisszenario · ~40%+ im Bull-Szenario · Exit-Horizont 5–7 Jahre"
+    },
+    "vtnam": {
+      "companyName": "VTNAM Sports Management",
+      "description": "Padel-Tennis-Expansion, Vietnam",
+      "amount": "A$2.500.000 Zielvolumen: Mindestanlage A$50.000",
+      "returns": "20,41% Ziel-IRR · 26% Markt-CAGR"
+    },
+    "completed": {
+      "companyName": "Details auf Anfrage erhältlich",
+      "description": "Strategische Akquisition im Bereich Sachwerte",
+      "amount": "Nicht offengelegt"
+    }
+  },
+  "services": {
+    "sectionTitle": "MIS- & Treuhanddienste",
+    "sectionSubtitle": "Für Fondsmanager & Immobilienentwickler",
+    "cta": "Besprechen Sie Ihre Struktur",
+    "item1Title": "Managed Investment Schemes",
+    "item1Body": "Zugelassen in den Bereichen Wertpapiere, Fremdkapital, Managed Investment Schemes und Derivate. Wir bieten Strukturierungs- und Vermittlungsdienste für alle, die verschiedene Arten von Managed Investment Schemes betreiben möchten.",
+    "item2Title": "Treuhanddienste",
+    "item2Body": "Treuhand- und Vermittlungsdienste für Immobilienentwickler, nicht börsennotierte Fonds und Immobilienfonds: wir stellen die lizenzierte Infrastruktur bereit, die Ihr Vehikel benötigt.",
+    "item3Title": "AFSL-Lizenzierung & Produktdesign",
+    "item3Body": "AFSL-Lizenzierung und Produktdesign für Fondsmanager, Fintech-Start-ups, Immobilienentwickler und Immobilienfonds, von der ersten Struktur bis zum Vertrieb.",
+    "item4Title": "Unternehmensberatung & Vertrieb",
+    "item4Body": "Wir arbeiten mit Aktienbroker-Gruppen, Beratern, Consultants sowie PR- und IR-Spezialisten zusammen, um Transaktionen und Investitionen von Großanlegern zu ermöglichen."
+  },
+  "transactions": {
+    "sectionTitle": "Ausgewählte Transaktionen",
+    "sectionSubtitle": "Ein Nachweis präziser Umsetzung",
+    "wholesaleBadge": "Nur für Großanleger",
+    "footnote": "Weitere Transaktionshistorie ist für qualifizierte Anleger auf Anfrage erhältlich."
+  },
+  "about": {
+    "headlineLine1": "Boutique-Präzision.",
+    "headlineLine2": "Institutioneller Maßstab.",
+    "bodyBeforeHighlight": "Spartan Capital Management wurde 2018 gegründet und ist Unternehmensberater für Unternehmen, Gründer und Investoren und bietet Unternehmensberatungs- und Investmentbanking-Dienstleistungen in einer Reihe von Sektoren an. Wir sind zugelassen in ",
+    "bodyHighlight": "Wertpapieren, Fremdkapital, Managed Investment Schemes und Derivaten",
+    "bodyAfterHighlight": " und bieten ein vollständig integriertes Leistungsspektrum in den Bereichen Immobilien, Bergbau, Eigen- und Fremdkapitalmärkte sowie Derivatehandel, ausschließlich im Großanlegermarkt.",
+    "leadershipLabel": "Führung",
+    "leaderName": "Darren Patterson",
+    "leaderRole": "Managing Director",
+    "leaderQuote": "„Die meisten Transaktionen scheitern nicht an der Finanzierung. Sie scheitern, weil die Übereinstimmung längst verschwindet, bevor die Unterlagen es tun.“",
+    "leaderBio1": "Herr Patterson verfügt über mehr als 20 Jahre Erfahrung mit Start-up- und Blue-Chip-Technologieunternehmen in Australien, Europa, den USA und Asien, die sich über Telekommunikation, IT, digitale Medien, Fintech, PropTech, Private Equity, Venture Capital und öffentliche Kapitalmärkte erstrecken. Er engagiert sich bei Unternehmen, Investoren und Managementteams als Direktor, Berater, leitende Führungskraft oder Investor, um außergewöhnliche Ergebnisse in der gesamten APAC-Region zu ermöglichen.",
+    "leaderBio2": "Er ist Mitgründer und ehemaliger CEO von BrickX, Australiens erster regulierter Immobilien-Investmentplattform, war in mehreren öffentlichen Aufsichtsräten tätig und ist Financial Licence Holder und Responsible Manager sowie Graduate Member des Australian Institute of Company Directors. Er hält einen MBA der University of Chicago Booth School of Business und einen Bachelor of Computer Science der University of Technology Sydney.",
+    "linkedin": "Auf LinkedIn vernetzen",
+    "marketEntryLabel": "Markteintritts-Erfahrung",
+    "marketEntryAustralia": "Australien",
+    "marketEntryEurope": "Europa",
+    "marketEntryUS": "Vereinigte Staaten",
+    "marketEntryAsia": "Asien-Pazifik",
+    "marketEntryNote": "Zwei Jahrzehnte Erfahrung bei der Begleitung von Unternehmen in neue Märkte – als Direktor, Investor und Operator."
+  },
+  "form": {
+    "title": "Interesse bekunden",
+    "subtitle": "Ausschließlich für Großanleger",
+    "fullName": "Vollständiger Name *",
+    "email": "E-Mail-Adresse *",
+    "phone": "Telefonnummer",
+    "company": "Unternehmen / Fonds",
+    "interestedOpportunity": "Gewünschte Gelegenheit",
+    "generalEnquiry": "Allgemeine Anfrage",
+    "message": "Nachricht",
+    "submit": "Anfrage senden",
+    "genericError": "Ein Fehler ist aufgetreten.",
+    "submitError": "Anfrage konnte nicht gesendet werden",
+    "successTitle": "Anfrage erhalten",
+    "successMessage": "Vielen Dank für Ihr Interesse. Ein Mitglied unseres Teams wird sich in Kürze bei Ihnen melden, um Ihre Anfrage zu bearbeiten.",
+    "submitAnother": "Weitere senden",
+    "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+  },
+  "footer": {
+    "sydneyOffice": "Büro Sydney",
+    "addressLine1": "Level 26, 1 Bligh Street",
+    "addressLine2": "Sydney NSW 2000, Australien",
+    "contact": "Kontakt",
+    "entity": "Spartan Capital Management Pty Ltd, AFSL: 514394 | ACN: 626 331 217",
+    "disclaimerLabel": "Wichtiger Haftungsausschluss:",
+    "disclaimerText": "Dies ist eine regulierte Anlagemöglichkeit. Die hierin enthaltenen Informationen sind vertraulich und ausschließlich für Großanleger/erfahrene Anleger im Sinne des Corporations Act 2001 (Cth) bestimmt.",
+    "generalAdviceLabel": "Allgemeiner Beratungshinweis:",
+    "generalAdviceText": "Die Informationen auf dieser Website sind allgemeiner Natur und berücksichtigen nicht Ihre Ziele, Ihre finanzielle Situation oder Ihre Bedürfnisse; die vergangene Wertentwicklung ist kein verlässlicher Indikator für die künftige Wertentwicklung; ziehen Sie vor einer Anlage die Einholung unabhängiger Finanzberatung in Betracht.",
+    "noOfferLabel": "Kein Angebot:",
+    "noOfferText": "Nichts auf dieser Website stellt ein Wertpapierangebot an Privatanleger dar; Angebote erfolgen ausschließlich über förmliche Angebotsunterlagen an berechtigte Anleger.",
+    "copyright": "© {{year}} Spartan Capital Management Pty Ltd. Alle Rechte vorbehalten."
+  },
+  "share": {
+    "button": "Gelegenheiten teilen",
+    "shareOn": "Auf {{platform}} teilen"
+  },
+  "stickyCta": {
+    "label": "Nur für Großanleger",
+    "title": "Sichern Sie sich Ihre Zuteilung",
+    "body": "Zwei offene Transaktionen: vorrangige Zuteilung nach dem Prinzip der frühesten Zusage. Begrenzte Verfügbarkeit.",
+    "button": "Interesse bekunden",
+    "dismiss": "Schließen"
+  },
+  "marketEntry": {
+    "label": "Grenzüberschreitende Beratung",
+    "title": "Gründer & Markteintritt",
+    "body": "Wir unterstützen Finanz-, Marketing- und IT-Unternehmen, Gründer, Projektentwickler und Fondsmanager in Australien, Singapur, Hongkong, Malaysia, Vietnam, dem Vereinigten Königreich, den USA, Indien und Indonesien bei digitaler Skalierung, Kapitalbeschaffung und Wachstum – mit über 30 Jahren internationaler Erfahrung.",
+    "countries": [
+      "Australien",
+      "Singapur",
+      "Hongkong",
+      "Malaysia",
+      "Vietnam",
+      "Vereinigtes Königreich",
+      "USA",
+      "Indien",
+      "Indonesien"
+    ],
+    "cta": "Auf LinkedIn vernetzen"
+  },
+  "chat": {
+    "button": "Concierge",
+    "title": "Investoren-Concierge",
+    "greeting": "Willkommen bei Spartan Capital. Was führt Sie heute zu uns: möchten Sie investieren, Kapital beschaffen oder unsere Lizenzierungs- und Treuhanddienste kennenlernen?",
+    "optionInvest": "Ich möchte investieren",
+    "optionRaise": "Ich möchte Kapital beschaffen",
+    "optionLicensing": "Lizenzierungs- & Treuhanddienste",
+    "placeholder": "Nachricht eingeben…",
+    "error": "Entschuldigung, ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut oder nutzen Sie das Kontaktformular unten.",
+    "disclaimer": "Nur allgemeine Informationen, keine Finanzberatung."
+  }
+}
